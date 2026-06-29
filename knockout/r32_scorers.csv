@@ -1,0 +1,129 @@
+match,side,team,lam_team,player,share,exp_goals,p_score,conf,pen_share,wc_goals,is_watch
+73,home,South Africa,0.77,Oswin Appollis,0.1722,0.133,0.124,HIGH,0.26,0,1
+73,home,South Africa,0.77,Lyle Foster,0.1648,0.127,0.119,HIGH,0.0,0,0
+73,home,South Africa,0.77,Evidence Makgopa,0.1209,0.093,0.089,HIGH,0.0,0,0
+73,home,South Africa,0.77,Themba Zwane,0.0749,0.058,0.056,MED,0.0,0,0
+73,away,Canada,1.64,Jonathan David,0.173,0.284,0.247,HIGH,0.19,0,1
+73,away,Canada,1.64,Cyle Larin,0.1664,0.273,0.239,HIGH,0.08,1,0
+73,away,Canada,1.64,Tajon Buchanan,0.1077,0.177,0.162,HIGH,0.0,0,0
+73,away,Canada,1.64,Lucas Cavallini,0.0604,0.099,0.094,MED,0.0,0,0
+74,home,Germany,1.56,Kai Havertz,0.1056,0.165,0.152,HIGH,0.4,2,1
+74,home,Germany,1.56,Serge Gnabry,0.0768,0.12,0.113,HIGH,0.0,0,0
+74,home,Germany,1.56,Jamal Musiala,0.0747,0.117,0.11,HIGH,0.0,1,0
+74,home,Germany,1.56,Florian Wirtz,0.0696,0.109,0.103,HIGH,0.0,0,0
+74,away,Paraguay,0.8,Julio Enciso,0.1552,0.124,0.117,HIGH,0.29,0,1
+74,away,Paraguay,0.8,Antonio Sanabria,0.1487,0.119,0.112,MED,0.0,0,0
+74,away,Paraguay,0.8,Omar Alderete,0.1104,0.088,0.085,HIGH,0.0,0,0
+74,away,Paraguay,0.8,Matías Galarza,0.0934,0.075,0.072,HIGH,0.0,0,0
+75,home,Netherlands,0.96,Memphis Depay,0.1878,0.18,0.165,HIGH,0.28,0,1
+75,home,Netherlands,0.96,Cody Gakpo,0.1407,0.135,0.126,HIGH,0.36,0,0
+75,home,Netherlands,0.96,Donyell Malen,0.0767,0.074,0.071,HIGH,0.0,0,0
+75,home,Netherlands,0.96,Denzel Dumfries,0.0683,0.066,0.063,HIGH,0.0,0,0
+75,away,Morocco,0.98,Ayoub El Kaabi,0.1717,0.168,0.155,HIGH,0.0,0,1
+75,away,Morocco,0.98,Brahim Díaz,0.1456,0.143,0.133,HIGH,0.31,0,0
+75,away,Morocco,0.98,Ismael Saibari,0.1197,0.117,0.111,HIGH,0.0,1,0
+75,away,Morocco,0.98,Youssef En-Nesyri,0.0912,0.089,0.085,HIGH,0.0,0,0
+76,home,Brazil,1.41,Vinícius Júnior,0.1197,0.169,0.155,HIGH,0.0,1,1
+76,home,Brazil,1.41,Raphinha,0.1186,0.167,0.154,HIGH,0.46,0,0
+76,home,Brazil,1.41,Neymar,0.1102,0.155,0.144,MED,0.34,0,0
+76,home,Brazil,1.41,Lucas Paquetá,0.0779,0.11,0.104,HIGH,0.2,0,0
+76,away,Japan,0.89,Ayase Ueda,0.1156,0.103,0.098,MED,0.18,0,1
+76,away,Japan,0.89,Takumi Minamino,0.0968,0.086,0.083,MED,0.02,0,0
+76,away,Japan,0.89,Daichi Kamada,0.096,0.085,0.082,HIGH,0.0,1,0
+76,away,Japan,0.89,Kōki Ogawa,0.07,0.062,0.06,MED,0.0,0,0
+77,home,France,2.06,Kylian Mbappé,0.2764,0.569,0.434,HIGH,0.33,0,1
+77,home,France,2.06,Olivier Giroud,0.0761,0.157,0.145,MED,0.08,0,0
+77,home,France,2.06,Randal Kolo Muani,0.0686,0.141,0.132,HIGH,0.16,0,0
+77,home,France,2.06,Adrien Rabiot,0.0594,0.122,0.115,HIGH,0.0,0,0
+77,away,Sweden,0.85,Viktor Gyokeres,0.2796,0.238,0.212,HIGH,0.13,1,1
+77,away,Sweden,0.85,Alexander Isak,0.1157,0.098,0.094,HIGH,0.0,1,0
+77,away,Sweden,0.85,Yasin Ayari,0.0835,0.071,0.068,HIGH,0.0,2,0
+77,away,Sweden,0.85,Emil Forsberg,0.0744,0.063,0.061,MED,0.29,0,0
+78,home,Ivory Coast,0.82,Amad Diallo,0.135,0.111,0.105,HIGH,0.0,1,1
+78,home,Ivory Coast,0.82,Franck Kessié,0.0893,0.073,0.071,HIGH,0.22,0,0
+78,home,Ivory Coast,0.82,Sébastien Haller,0.079,0.065,0.063,HIGH,0.24,0,0
+78,home,Ivory Coast,0.82,Yan Diomande,0.0757,0.062,0.06,HIGH,0.0,0,0
+78,away,Norway,1.46,Erling Haaland,0.4385,0.64,0.473,HIGH,0.06,0,1
+78,away,Norway,1.46,Alexander Sørloth,0.1545,0.226,0.202,HIGH,0.0,0,0
+78,away,Norway,1.46,Thelo Aasgaard,0.0752,0.11,0.104,HIGH,0.21,0,0
+78,away,Norway,1.46,Antonio Nusa,0.0658,0.096,0.092,HIGH,0.0,0,0
+79,home,Mexico,0.72,Raul Jiménez,0.1883,0.136,0.127,HIGH,0.18,1,1
+79,home,Mexico,0.72,César Montes,0.0897,0.065,0.063,HIGH,0.0,0,0
+79,home,Mexico,0.72,Edson Álvarez,0.072,0.052,0.051,HIGH,0.0,0,0
+79,home,Mexico,0.72,Orbelín Pineda,0.0635,0.046,0.045,MED,0.49,0,0
+79,away,Ecuador,0.88,Enner Valencia,0.3319,0.292,0.253,HIGH,0.33,0,1
+79,away,Ecuador,0.88,Gonzalo Plata,0.101,0.089,0.085,MED,0.0,0,0
+79,away,Ecuador,0.88,Félix Torres,0.0664,0.058,0.057,MED,0.0,0,0
+79,away,Ecuador,0.88,Alan Minda,0.061,0.054,0.052,MED,0.0,0,0
+80,home,England,1.55,Harry Kane,0.3255,0.504,0.396,HIGH,0.3,0,1
+80,home,England,1.55,Bukayo Saka,0.0749,0.116,0.11,HIGH,0.0,0,0
+80,home,England,1.55,Marcus Rashford,0.0557,0.086,0.083,HIGH,0.32,0,0
+80,home,England,1.55,Declan Rice,0.0453,0.07,0.068,HIGH,0.0,0,0
+80,away,DR Congo,0.41,Cédric Bakambu,0.184,0.075,0.073,HIGH,0.02,0,1
+80,away,DR Congo,0.41,Yoane Wissa,0.1303,0.053,0.052,HIGH,0.14,0,0
+80,away,DR Congo,0.41,Théo Bongonda,0.1155,0.047,0.046,HIGH,0.0,0,0
+80,away,DR Congo,0.41,Gaël Kakuta,0.0817,0.033,0.033,HIGH,0.45,0,0
+81,home,United States,1.82,Jesús Ferreira,0.0991,0.18,0.165,MED,0.13,0,1
+81,home,United States,1.82,Christian Pulisic,0.0895,0.163,0.15,MED,0.19,0,0
+81,home,United States,1.82,Diego Luna,0.0778,0.142,0.132,HIGH,0.0,0,0
+81,home,United States,1.82,Malik Tillman,0.0768,0.14,0.13,HIGH,0.0,0,0
+81,away,Bosnia and Herzegovina,0.91,Edin Džeko,0.2967,0.27,0.237,HIGH,0.01,0,1
+81,away,Bosnia and Herzegovina,0.91,Haris Tabaković,0.0913,0.083,0.08,HIGH,0.0,0,0
+81,away,Bosnia and Herzegovina,0.91,Ermedin Demirović,0.0729,0.066,0.064,HIGH,0.0,0,0
+81,away,Bosnia and Herzegovina,0.91,Smail Prevljak,0.0368,0.033,0.033,LOW,0.0,0,0
+82,home,Belgium,1.33,Romelu Lukaku,0.211,0.281,0.245,HIGH,0.15,0,1
+82,home,Belgium,1.33,Kevin De Bruyne,0.1387,0.185,0.169,HIGH,0.27,0,0
+82,home,Belgium,1.33,Jérémy Doku,0.0724,0.096,0.092,HIGH,0.0,0,0
+82,home,Belgium,1.33,Youri Tielemans,0.0693,0.092,0.088,HIGH,0.19,0,0
+82,away,Senegal,0.96,Sadio Mané,0.1922,0.185,0.168,HIGH,0.13,0,1
+82,away,Senegal,0.96,Ismaïla Sarr,0.102,0.098,0.093,HIGH,0.08,0,0
+82,away,Senegal,0.96,Nicolas Jackson,0.0883,0.085,0.081,HIGH,0.24,0,0
+82,away,Senegal,0.96,Habib Diallo,0.0874,0.084,0.08,HIGH,0.0,0,0
+83,home,Portugal,1.49,Cristiano Ronaldo,0.2917,0.435,0.352,HIGH,0.23,0,1
+83,home,Portugal,1.49,Bruno Fernandes,0.1282,0.191,0.174,HIGH,0.24,0,0
+83,home,Portugal,1.49,João Félix,0.0608,0.091,0.087,HIGH,0.0,0,0
+83,home,Portugal,1.49,Bernardo Silva,0.0575,0.086,0.082,HIGH,0.0,0,0
+83,away,Croatia,0.96,Andrej Kramarić,0.1969,0.189,0.172,HIGH,0.07,0,1
+83,away,Croatia,0.96,Ivan Perišić,0.122,0.117,0.111,HIGH,0.15,0,0
+83,away,Croatia,0.96,Luka Modrić,0.0827,0.079,0.076,HIGH,0.44,0,0
+83,away,Croatia,0.96,Mario Pašalić,0.061,0.059,0.057,HIGH,0.0,0,0
+84,home,Spain,1.88,Mikel Oyarzabal,0.1384,0.26,0.229,HIGH,0.25,0,1
+84,home,Spain,1.88,Mikel Merino,0.1041,0.196,0.178,HIGH,0.0,0,0
+84,home,Spain,1.88,Ferran Torres,0.097,0.182,0.167,HIGH,0.05,0,0
+84,home,Spain,1.88,Álvaro Morata,0.0866,0.163,0.15,MED,0.02,0,0
+84,away,Austria,0.75,Marko Arnautović,0.2415,0.181,0.166,HIGH,0.26,0,1
+84,away,Austria,0.75,Michael Gregoritsch,0.1589,0.119,0.112,HIGH,0.0,0,0
+84,away,Austria,0.75,Marcel Sabitzer,0.1458,0.109,0.104,HIGH,0.26,0,0
+84,away,Austria,0.75,Christoph Baumgartner,0.1004,0.075,0.073,HIGH,0.0,0,0
+85,home,Switzerland,1.59,Breel Embolo,0.1765,0.281,0.245,HIGH,0.14,1,1
+85,home,Switzerland,1.59,Zeki Amdouni,0.0939,0.149,0.139,MED,0.15,0,0
+85,home,Switzerland,1.59,Remo Freuler,0.0728,0.116,0.109,MED,0.0,0,0
+85,home,Switzerland,1.59,Rubén Vargas,0.0687,0.109,0.104,HIGH,0.0,0,0
+85,away,Algeria,1.07,Mohamed Amoura,0.1997,0.214,0.192,HIGH,0.27,0,1
+85,away,Algeria,1.07,Riyad Mahrez,0.1599,0.171,0.157,HIGH,0.22,0,0
+85,away,Algeria,1.07,Baghdad Bounedjah,0.1291,0.138,0.129,HIGH,0.07,0,0
+85,away,Algeria,1.07,Islam Slimani,0.0803,0.086,0.082,MED,0.09,0,0
+86,home,Argentina,2.33,Lionel Messi,0.2616,0.61,0.456,HIGH,0.19,0,1
+86,home,Argentina,2.33,Lautaro Martínez,0.1951,0.454,0.365,HIGH,0.0,0,0
+86,home,Argentina,2.33,Julián Alvarez,0.1306,0.304,0.262,HIGH,0.0,0,0
+86,home,Argentina,2.33,Thiago Almada,0.0513,0.119,0.113,HIGH,0.0,0,0
+86,away,Cape Verde,0.33,Dailon Livramento,0.1723,0.057,0.055,HIGH,0.0,0,1
+86,away,Cape Verde,0.33,Willy Semedo,0.095,0.031,0.031,HIGH,0.0,0,0
+86,away,Cape Verde,0.33,Jamiro Monteiro,0.0923,0.03,0.03,MED,0.0,0,0
+86,away,Cape Verde,0.33,Ryan Mendes,0.089,0.029,0.029,MED,0.3,0,0
+87,home,Colombia,2.2,Luis Díaz,0.2078,0.457,0.367,HIGH,0.08,0,1
+87,home,Colombia,2.2,Luis Suárez,0.1018,0.224,0.201,HIGH,0.0,0,0
+87,home,Colombia,2.2,James Rodríguez,0.0993,0.218,0.196,HIGH,0.49,0,0
+87,home,Colombia,2.2,Jhon Córdoba,0.0845,0.186,0.17,HIGH,0.0,0,0
+87,away,Ghana,0.58,Jordan Ayew,0.238,0.138,0.129,HIGH,0.38,0,1
+87,away,Ghana,0.58,Mohammed Kudus,0.1379,0.08,0.077,HIGH,0.0,0,0
+87,away,Ghana,0.58,Thomas Partey,0.1317,0.076,0.074,HIGH,0.0,0,0
+87,away,Ghana,0.58,Alexander Djiku,0.0982,0.057,0.055,HIGH,0.0,0,0
+88,home,Australia,0.99,Jackson Irvine,0.0974,0.096,0.092,HIGH,0.0,0,1
+88,home,Australia,0.99,Kusini Yengi,0.0871,0.086,0.083,MED,0.16,0,0
+88,home,Australia,0.99,Craig Goodwin,0.0803,0.079,0.076,MED,0.0,0,0
+88,home,Australia,0.99,Martin Boyle,0.0723,0.072,0.069,HIGH,0.42,0,0
+88,away,Egypt,0.76,Mohamed Salah,0.3818,0.29,0.252,HIGH,0.26,0,1
+88,away,Egypt,0.76,Omar Marmoush,0.1176,0.089,0.086,HIGH,0.25,0,0
+88,away,Egypt,0.76,Trézéguet,0.1124,0.085,0.082,MED,0.0,0,0
+88,away,Egypt,0.76,Mostafa Mohamed,0.0962,0.073,0.071,MED,0.17,0,0

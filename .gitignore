@@ -1,0 +1,42 @@
+# --- secrets: NEVER commit ---
+.env
+.env.*
+!.env.example
+pipeline.log
+
+# --- private: job-hunt strategy, outreach, internal working notes ---
+jobhunt/
+CLAUDE.md
+.agents/
+
+# --- private by default (uncomment to publish; review for candid notes first) ---
+devlog/
+tweets/
+
+# --- python ---
+__pycache__/
+*.pyc
+*.pyo
+
+# --- os / editor ---
+.DS_Store
+
+# --- local pipeline artifacts ---
+sim_results_prev.csv
+.gstack/
+
+# --- generated charts & intermediate outputs (scripts regenerate these) ---
+/*.png
+/*.svg
+/*.html
+*.bak.csv
+backtest_predictions.csv
+backtest_v2_comparison.csv
+blend_forward.csv
+sim_results.csv
+# keep the curated README hero
+!assets/hero_calibration.png
+
+# --- junk / build leftovers ---
+*.zip
+skills-lock.json

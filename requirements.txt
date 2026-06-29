@@ -1,0 +1,14 @@
+# core model + evaluation
+pandas
+numpy
+scipy
+scikit-learn
+statsmodels
+
+# charts / visuals
+matplotlib
+cairosvg
+
+# data + config
+requests
+python-dotenv

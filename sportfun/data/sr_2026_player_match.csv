@@ -1,0 +1,350 @@
+match,team,opponent,player,pos,started,minutes,gf,ga,goals,assists,appearance,goal_pts,assist_pts,card_pts,cs_pts,conceded_pts,result_pts,vol_pts,sr_box,xi_avail,pos_src
+australia_turkiye,Turkiye,Australia,Kenan Yildiz,MID,False,44.0,0,2,0,0,5,0,0,0,0,-6,0.0,19.0,18.0,False,inferred
+australia_turkiye,Australia,Turkiye,Nishan Velupillay,MID,False,29.0,2,0,0,0,5,0,0,0,0,0,5.0,12.5,22.5,False,inferred
+australia_turkiye,Turkiye,Australia,Yunus Akgün,MID,False,28.0,0,2,0,0,5,0,0,-10,0,-6,0.0,12.1,1.1,False,inferred
+australia_turkiye,Australia,Turkiye,Jason Geria,MID,False,16.0,2,0,0,0,5,0,0,0,0,0,5.0,6.9,16.9,False,inferred
+australia_turkiye,Australia,Turkiye,Tete Yengi,MID,False,16.0,2,0,0,0,5,0,0,0,0,0,5.0,6.9,16.9,False,inferred
+australia_turkiye,Turkiye,Australia,Salih Özcan,MID,False,9.0,0,2,0,0,5,0,0,0,0,-6,0.0,3.9,2.9,False,inferred
+australia_turkiye,Turkiye,Australia,Mert Müldür,MID,False,9.0,0,2,0,0,5,0,0,0,0,-6,0.0,3.9,2.9,False,inferred
+australia_turkiye,Australia,Turkiye,Aziz Behich,DEF,False,7.0,2,0,0,0,5,0,0,0,0,0,5.0,3.1,13.1,False,inferred
+australia_turkiye,Australia,Turkiye,Jackson Irvine,MID,False,7.0,2,0,0,0,5,0,0,0,0,0,5.0,3.0,13.0,False,inferred
+australia_turkiye,Turkiye,Australia,Deniz Gül,MID,False,5.0,0,2,0,0,5,0,0,0,0,-6,0.0,2.2,1.2,False,inferred
+australia_turkiye,Australia,Turkiye,Nestory Irankunda,MID,True,90.0,2,0,1,0,10,60,0,0,10,0,10.0,38.9,128.9,False,inferred
+australia_turkiye,Australia,Turkiye,Paul Okon-Engstler,MID,True,90.0,2,0,0,1,10,0,30,0,10,0,10.0,38.9,98.9,False,inferred
+australia_turkiye,Australia,Turkiye,Connor Metcalfe,MID,True,90.0,2,0,1,0,10,60,0,0,10,0,10.0,38.9,128.9,False,inferred
+brazil_morocco,Brazil,Morocco,Danilo,DEF,False,44.0,1,1,0,0,5,0,0,0,0,-5,7.5,19.5,27.0,False,inferred
+brazil_morocco,Brazil,Morocco,Fabinho,MID,False,44.0,1,1,0,0,5,0,0,0,0,-3,7.5,19.0,28.5,False,inferred
+brazil_morocco,Brazil,Morocco,Matheus Cunha,MID,False,29.0,1,1,0,0,5,0,0,0,0,-3,7.5,12.5,22.0,False,inferred
+brazil_morocco,Brazil,Morocco,Luiz Henrique,MID,False,29.0,1,1,0,0,5,0,0,0,0,-3,7.5,12.5,22.0,False,inferred
+brazil_morocco,Morocco,Brazil,Samir El Mourabet,MID,False,26.0,1,1,0,0,5,0,0,0,0,-3,7.5,11.3,20.8,False,inferred
+brazil_morocco,Morocco,Brazil,Chemsdine Talbi,MID,False,26.0,1,1,0,0,5,0,0,0,0,-3,7.5,11.3,20.8,False,inferred
+brazil_morocco,Morocco,Brazil,Ayoube Amaimouni-Echghouyab,MID,False,10.0,1,1,0,0,5,0,0,0,0,-3,7.5,4.3,13.8,False,inferred
+brazil_morocco,Morocco,Brazil,Anass Salah-Eddine,MID,False,10.0,1,1,0,0,5,0,0,0,0,-3,7.5,4.3,13.8,False,inferred
+brazil_morocco,Morocco,Brazil,Soufiane Rahimi,MID,False,1.0,1,1,0,0,5,0,0,0,0,-3,7.5,0.4,9.9,False,inferred
+brazil_morocco,Morocco,Brazil,Ismael Saibari,MID,True,90.0,1,1,1,0,10,60,0,0,0,-3,15.0,38.9,120.9,False,inferred
+brazil_morocco,Morocco,Brazil,Brahim Díaz,MID,True,90.0,1,1,0,1,10,0,30,0,0,-3,15.0,38.9,90.9,False,inferred
+brazil_morocco,Brazil,Morocco,Vinícius Júnior,FWD,True,90.0,1,1,1,0,10,60,0,0,0,0,15.0,27.9,112.9,False,inferred
+brazil_morocco,Brazil,Morocco,Bruno Guimarães,MID,True,90.0,1,1,0,1,10,0,30,0,0,-3,15.0,38.9,90.9,False,inferred
+brazil_morocco,Brazil,Morocco,Casemiro,MID,True,90.0,1,1,0,0,10,0,0,-10,0,-3,15.0,38.9,50.9,False,inferred
+brazil_morocco,Brazil,Morocco,Roger Ibañez,MID,True,90.0,1,1,0,0,10,0,0,-10,0,-3,15.0,38.9,50.9,False,inferred
+canada_bosnia,Canada,Bosnia and Herzegovina,Maxime Crépeau,GK,True,95.0,1,1,0,0,10,0,0,0,0,-5,5.0,30.3,40.3,True,xi
+canada_bosnia,Canada,Bosnia and Herzegovina,Alistair Johnston,DEF,True,95.0,1,1,0,0,10,0,0,-10,0,-5,5.0,42.0,42.0,True,xi
+canada_bosnia,Canada,Bosnia and Herzegovina,Luc De Fougerolles,DEF,True,95.0,1,1,0,0,10,0,0,-10,0,-5,5.0,42.0,42.0,True,xi
+canada_bosnia,Canada,Bosnia and Herzegovina,Derek Cornelius,DEF,True,95.0,1,1,0,0,10,0,0,0,0,-5,5.0,42.0,52.0,True,xi
+canada_bosnia,Canada,Bosnia and Herzegovina,Richie Laryea,DEF,True,95.0,1,1,0,0,10,0,0,0,0,-5,5.0,42.0,52.0,True,xi
+canada_bosnia,Canada,Bosnia and Herzegovina,Tajon Buchanan,MID,True,61.0,1,1,0,0,10,0,0,0,0,-3,5.0,26.4,38.4,True,xi
+canada_bosnia,Canada,Bosnia and Herzegovina,Ismaël Koné,MID,True,95.0,1,1,0,0,10,0,0,0,0,-3,5.0,41.1,53.1,True,xi
+canada_bosnia,Canada,Bosnia and Herzegovina,Stephen Eustaquio,MID,True,91.0,1,1,0,0,10,0,0,0,0,-3,5.0,39.4,51.4,True,xi
+canada_bosnia,Canada,Bosnia and Herzegovina,Liam Millar,MID,True,61.0,1,1,0,0,10,0,0,0,0,-3,5.0,26.4,38.4,True,xi
+canada_bosnia,Canada,Bosnia and Herzegovina,Jonathan David,FWD,True,61.0,1,1,0,0,10,0,0,0,0,0,5.0,18.9,33.9,True,xi
+canada_bosnia,Canada,Bosnia and Herzegovina,Tani Oluwaseyi,FWD,True,76.0,1,1,0,0,10,0,0,0,0,0,5.0,23.6,38.6,True,xi
+canada_bosnia,Bosnia and Herzegovina,Canada,Nikola Vasilj,GK,True,95.0,1,1,0,0,10,0,0,0,0,-5,5.0,30.3,40.3,True,xi
+canada_bosnia,Bosnia and Herzegovina,Canada,Amar Dedic,DEF,True,95.0,1,1,0,0,10,0,0,0,0,-5,5.0,42.0,52.0,True,xi
+canada_bosnia,Bosnia and Herzegovina,Canada,Nikola Katic,DEF,True,95.0,1,1,0,0,10,0,0,-10,0,-5,5.0,42.0,42.0,True,xi
+canada_bosnia,Bosnia and Herzegovina,Canada,Tarik Muharemovic,DEF,True,95.0,1,1,0,0,10,0,0,0,0,-5,5.0,42.0,52.0,True,xi
+canada_bosnia,Bosnia and Herzegovina,Canada,Sead Kolasinac,DEF,True,83.0,1,1,0,1,10,0,30,0,0,-5,5.0,36.7,76.7,True,xi
+canada_bosnia,Bosnia and Herzegovina,Canada,Esmir Bajraktarevic,MID,True,74.0,1,1,0,0,10,0,0,0,0,-3,5.0,32.0,44.0,True,xi
+canada_bosnia,Bosnia and Herzegovina,Canada,Ivan Basic,MID,True,61.0,1,1,0,0,10,0,0,0,0,-3,5.0,26.4,38.4,True,xi
+canada_bosnia,Bosnia and Herzegovina,Canada,Benjamin Tahirovic,MID,True,95.0,1,1,0,0,10,0,0,0,0,-3,5.0,41.1,53.1,True,xi
+canada_bosnia,Bosnia and Herzegovina,Canada,Amar Memic,MID,True,74.0,1,1,0,0,10,0,0,0,0,-3,5.0,32.0,44.0,True,xi
+canada_bosnia,Bosnia and Herzegovina,Canada,Ermedin Demirovic,FWD,True,95.0,1,1,0,0,10,0,0,-10,0,0,5.0,29.4,34.4,True,xi
+canada_bosnia,Bosnia and Herzegovina,Canada,Jovo Lukic,FWD,True,61.0,1,1,1,0,10,60,0,-10,0,0,5.0,18.9,83.9,True,xi
+canada_bosnia,Canada,Bosnia and Herzegovina,Jacob Shaffelburg,MID,False,34.0,1,1,0,0,5,0,0,0,0,-3,2.5,14.7,19.2,True,inferred
+canada_bosnia,Canada,Bosnia and Herzegovina,Promise David,MID,False,34.0,1,1,0,1,5,0,30,0,0,-3,2.5,14.7,49.2,True,inferred
+canada_bosnia,Canada,Bosnia and Herzegovina,Ali Ahmed,MID,False,34.0,1,1,0,0,5,0,0,0,0,-3,2.5,14.7,19.2,True,inferred
+canada_bosnia,Bosnia and Herzegovina,Canada,Armin Gigovic,MID,False,34.0,1,1,0,0,5,0,0,0,0,-3,2.5,14.7,19.2,True,inferred
+canada_bosnia,Bosnia and Herzegovina,Canada,Samed Bazdar,MID,False,34.0,1,1,0,0,5,0,0,0,0,-3,2.5,14.7,19.2,True,inferred
+canada_bosnia,Bosnia and Herzegovina,Canada,Ivan Sunjic,MID,False,21.0,1,1,0,0,5,0,0,0,0,-3,2.5,9.1,13.6,True,inferred
+canada_bosnia,Bosnia and Herzegovina,Canada,Kerim Alajbegovic,MID,False,21.0,1,1,0,0,5,0,0,0,0,-3,2.5,9.1,13.6,True,inferred
+canada_bosnia,Canada,Bosnia and Herzegovina,Cyle Larin,FWD,False,19.0,1,1,1,0,5,60,0,0,0,0,2.5,5.9,73.4,True,inferred
+canada_bosnia,Bosnia and Herzegovina,Canada,Dzenis Burnic,MID,False,12.0,1,1,0,0,5,0,0,0,0,-3,2.5,5.2,9.7,True,inferred
+canada_bosnia,Canada,Bosnia and Herzegovina,Jonathan Osorio,MID,False,4.0,1,1,0,0,5,0,0,0,0,-3,2.5,1.7,6.2,True,inferred
+germany_curacao,Germany,Curacao,Neuer,GK,True,90.0,7,1,0,0,10,0,0,0,0,-5,10.0,28.7,43.7,True,xi
+germany_curacao,Germany,Curacao,Kimmich,DEF,True,83.0,7,1,0,2,10,0,60,0,0,-5,10.0,36.7,111.7,True,xi
+germany_curacao,Germany,Curacao,Tah,DEF,True,72.0,7,1,0,0,10,0,0,0,0,-5,10.0,31.8,46.8,True,xi
+germany_curacao,Germany,Curacao,Schlotterbeck,DEF,True,90.0,7,1,1,0,10,60,0,0,0,-5,10.0,39.8,114.8,True,xi
+germany_curacao,Germany,Curacao,Brown,DEF,True,72.0,7,1,1,1,10,60,30,0,0,-5,10.0,31.8,136.8,True,xi
+germany_curacao,Germany,Curacao,Nmecha,MID,True,72.0,7,1,1,0,10,60,0,0,0,-3,10.0,31.2,108.2,True,xi
+germany_curacao,Germany,Curacao,Pavlovic,MID,True,90.0,7,1,0,0,10,0,0,0,0,-3,10.0,38.9,55.9,True,xi
+germany_curacao,Germany,Curacao,Sané,MID,True,90.0,7,1,0,0,10,0,0,0,0,-3,10.0,38.9,55.9,True,xi
+germany_curacao,Germany,Curacao,Musiala,MID,True,64.0,7,1,1,0,10,60,0,0,0,-3,10.0,27.7,104.7,True,xi
+germany_curacao,Germany,Curacao,Wirtz,MID,True,90.0,7,1,0,1,10,0,30,0,0,-3,10.0,38.9,85.9,True,xi
+germany_curacao,Germany,Curacao,Havertz,FWD,True,90.0,7,1,2,0,10,120,0,0,0,0,10.0,27.9,167.9,True,xi
+germany_curacao,Curacao,Germany,Room,GK,True,90.0,1,7,0,0,10,0,0,0,0,-35,0.0,28.7,3.7,True,xi
+germany_curacao,Curacao,Germany,Floranus,DEF,True,90.0,1,7,0,0,10,0,0,0,0,-35,0.0,39.8,14.8,True,xi
+germany_curacao,Curacao,Germany,Bazoer,DEF,True,90.0,1,7,0,0,10,0,0,0,0,-35,0.0,39.8,14.8,True,xi
+germany_curacao,Curacao,Germany,Obispo,DEF,True,90.0,1,7,0,0,10,0,0,0,0,-35,0.0,39.8,14.8,True,xi
+germany_curacao,Curacao,Germany,Fonville,DEF,True,90.0,1,7,0,0,10,0,0,0,0,-35,0.0,39.8,14.8,True,xi
+germany_curacao,Curacao,Germany,Comenencia,MID,True,90.0,1,7,1,0,10,60,0,0,0,-21,0.0,38.9,87.9,True,xi
+germany_curacao,Curacao,Germany,L. Bacuna,MID,True,90.0,1,7,0,0,10,0,0,0,0,-21,0.0,38.9,27.9,True,xi
+germany_curacao,Curacao,Germany,J. Bacuna,MID,True,90.0,1,7,0,0,10,0,0,0,0,-21,0.0,38.9,27.9,True,xi
+germany_curacao,Curacao,Germany,Chong,MID,True,82.0,1,7,0,0,10,0,0,0,0,-21,0.0,35.5,24.5,True,xi
+germany_curacao,Curacao,Germany,Locadia,FWD,True,65.0,1,7,0,0,10,0,0,0,0,0,0.0,20.1,30.1,True,xi
+germany_curacao,Curacao,Germany,Hansen,FWD,True,46.0,1,7,0,0,10,0,0,0,0,0,0.0,14.3,24.3,True,xi
+germany_curacao,Curacao,Germany,Jeremy Antonisse,MID,False,44.0,1,7,0,0,5,0,0,0,0,-21,0.0,19.0,3.0,True,inferred
+germany_curacao,Germany,Curacao,Deniz Undav,MID,False,26.0,7,1,1,2,5,60,60,0,0,-3,5.0,11.3,138.3,True,inferred
+germany_curacao,Curacao,Germany,Jearl Margaritha,MID,False,25.0,1,7,0,0,5,0,0,0,0,-21,0.0,10.8,-5.2,True,inferred
+germany_curacao,Germany,Curacao,Antonio Rudiger,DEF,False,18.0,7,1,0,0,5,0,0,0,0,-5,5.0,8.0,13.0,True,inferred
+germany_curacao,Germany,Curacao,Leon Goretzka,MID,False,18.0,7,1,0,0,5,0,0,0,0,-3,5.0,7.8,14.8,True,inferred
+germany_curacao,Germany,Curacao,David Raum,DEF,False,18.0,7,1,0,0,5,0,0,0,0,-5,5.0,8.0,13.0,True,inferred
+germany_curacao,Curacao,Germany,Gervane Kastaneer,MID,False,8.0,1,7,0,0,5,0,0,0,0,-21,0.0,3.5,-12.5,True,inferred
+germany_curacao,Germany,Curacao,Waldemar Anton,MID,False,7.0,7,1,0,0,5,0,0,0,0,-3,5.0,3.0,10.0,True,inferred
+haiti_scotland,Haiti,Scotland,Josué Casimir,MID,False,34.0,0,1,0,0,5,0,0,0,0,-3,0.0,14.7,16.7,False,inferred
+haiti_scotland,Scotland,Haiti,Ryan Christie,MID,False,20.0,1,0,0,0,5,0,0,0,0,0,5.0,8.7,18.7,False,inferred
+haiti_scotland,Scotland,Haiti,Lyndon Dykes,MID,False,20.0,1,0,0,0,5,0,0,0,0,0,5.0,8.7,18.7,False,inferred
+haiti_scotland,Scotland,Haiti,Nathan Patterson,MID,False,20.0,1,0,0,0,5,0,0,0,0,0,5.0,8.7,18.7,False,inferred
+haiti_scotland,Haiti,Scotland,Lenny Joseph,MID,False,20.0,0,1,0,0,5,0,0,0,0,-3,0.0,8.7,10.7,False,inferred
+haiti_scotland,Scotland,Haiti,Findlay Curtis,MID,False,13.0,1,0,0,0,5,0,0,-10,0,0,5.0,5.6,5.6,False,inferred
+haiti_scotland,Scotland,Haiti,Kenny McLean,MID,False,13.0,1,0,0,0,5,0,0,-10,0,0,5.0,5.6,5.6,False,inferred
+haiti_scotland,Haiti,Scotland,Yassin Fortuné,MID,False,10.0,0,1,0,0,5,0,0,0,0,-3,0.0,4.3,6.3,False,inferred
+haiti_scotland,Scotland,Haiti,John McGinn,MID,True,95.0,1,0,1,0,10,60,0,0,10,0,10.0,41.1,131.1,False,inferred
+haiti_scotland,Haiti,Scotland,Jean-Ricner Bellegarde,MID,True,95.0,0,1,0,0,10,0,0,-10,0,-3,0.0,41.1,38.1,False,inferred
+haiti_scotland,Scotland,Haiti,Aaron Hickey,MID,True,95.0,1,0,0,0,10,0,0,-10,10,0,10.0,41.1,61.1,False,inferred
+ivory_coast_ecuador,Ivory Coast,Ecuador,Y. Fofana,GK,True,77.0,1,0,0,0,10,0,0,-10,40,0,10.0,24.6,74.6,True,xi
+ivory_coast_ecuador,Ivory Coast,Ecuador,Doué,DEF,True,89.0,1,0,0,0,10,0,0,-10,30,0,10.0,39.4,79.4,True,xi
+ivory_coast_ecuador,Ivory Coast,Ecuador,Singo,DEF,True,90.0,1,0,0,1,10,0,30,0,30,0,10.0,39.8,119.8,True,xi
+ivory_coast_ecuador,Ivory Coast,Ecuador,Agbadou,DEF,True,90.0,1,0,0,0,10,0,0,0,30,0,10.0,39.8,89.8,True,xi
+ivory_coast_ecuador,Ivory Coast,Ecuador,Konan,DEF,True,90.0,1,0,0,0,10,0,0,0,30,0,10.0,39.8,89.8,True,xi
+ivory_coast_ecuador,Ivory Coast,Ecuador,Diomande,MID,True,90.0,1,0,0,0,10,0,0,0,10,0,10.0,38.9,68.9,True,xi
+ivory_coast_ecuador,Ivory Coast,Ecuador,Kessié,MID,True,90.0,1,0,0,0,10,0,0,-10,10,0,10.0,38.9,58.9,True,xi
+ivory_coast_ecuador,Ivory Coast,Ecuador,S. Fofana,MID,True,90.0,1,0,0,0,10,0,0,0,10,0,10.0,38.9,68.9,True,xi
+ivory_coast_ecuador,Ivory Coast,Ecuador,Touré,MID,True,56.0,1,0,0,0,10,0,0,0,10,0,10.0,24.2,54.2,True,xi
+ivory_coast_ecuador,Ivory Coast,Ecuador,Pépé,FWD,True,77.0,1,0,0,0,10,0,0,0,0,0,10.0,23.9,43.9,True,xi
+ivory_coast_ecuador,Ivory Coast,Ecuador,Wahi,FWD,True,56.0,1,0,0,0,10,0,0,0,0,0,10.0,17.4,37.4,True,xi
+ivory_coast_ecuador,Ecuador,Ivory Coast,Galindez,GK,True,90.0,0,1,0,0,10,0,0,0,0,-5,0.0,28.7,33.7,True,xi
+ivory_coast_ecuador,Ecuador,Ivory Coast,Franco,DEF,True,62.0,0,1,0,0,10,0,0,0,0,-5,0.0,27.4,32.4,True,xi
+ivory_coast_ecuador,Ecuador,Ivory Coast,Ordóñez,DEF,True,90.0,0,1,0,0,10,0,0,0,0,-5,0.0,39.8,44.8,True,xi
+ivory_coast_ecuador,Ecuador,Ivory Coast,Pacho,DEF,True,90.0,0,1,0,0,10,0,0,0,0,-5,0.0,39.8,44.8,True,xi
+ivory_coast_ecuador,Ecuador,Ivory Coast,Yeboah,MID,True,62.0,0,1,0,0,10,0,0,0,0,-3,0.0,26.8,33.8,True,xi
+ivory_coast_ecuador,Ecuador,Ivory Coast,Caicedo,MID,True,90.0,0,1,0,0,10,0,0,0,0,-3,0.0,38.9,45.9,True,xi
+ivory_coast_ecuador,Ecuador,Ivory Coast,Vite,MID,True,90.0,0,1,0,0,10,0,0,0,0,-3,0.0,38.9,45.9,True,xi
+ivory_coast_ecuador,Ecuador,Ivory Coast,Hincapié,MID,True,90.0,0,1,0,0,10,0,0,0,0,-3,0.0,38.9,45.9,True,xi
+ivory_coast_ecuador,Ecuador,Ivory Coast,Plata,FWD,True,90.0,0,1,0,0,10,0,0,0,0,0,0.0,27.9,37.9,True,xi
+ivory_coast_ecuador,Ecuador,Ivory Coast,E. Valencia,FWD,True,77.0,0,1,0,0,10,0,0,0,0,0,0.0,23.9,33.9,True,xi
+ivory_coast_ecuador,Ecuador,Ivory Coast,Minda,FWD,True,56.0,0,1,0,0,10,0,0,0,0,0,0.0,17.4,27.4,True,xi
+ivory_coast_ecuador,Ecuador,Ivory Coast,Nilson Angulo,MID,False,34.0,0,1,0,0,5,0,0,0,0,-3,0.0,14.7,16.7,True,inferred
+ivory_coast_ecuador,Ivory Coast,Ecuador,Amad Diallo,MID,False,34.0,1,0,1,0,5,60,0,0,0,0,5.0,14.7,84.7,True,inferred
+ivory_coast_ecuador,Ivory Coast,Ecuador,Ange-Yoan Bonny,MID,False,34.0,1,0,0,0,5,0,0,0,0,0,5.0,14.7,24.7,True,inferred
+ivory_coast_ecuador,Ecuador,Ivory Coast,Angelo Preciado,DEF,False,28.0,0,1,0,0,5,0,0,0,0,-5,0.0,12.4,12.4,True,inferred
+ivory_coast_ecuador,Ecuador,Ivory Coast,Jackson Porozo,DEF,False,28.0,0,1,0,0,5,0,0,-10,0,-5,0.0,12.4,2.4,True,inferred
+ivory_coast_ecuador,Ivory Coast,Ecuador,Christ Inao Oulai,MID,False,13.0,1,0,0,0,5,0,0,0,0,0,5.0,5.6,15.6,True,inferred
+ivory_coast_ecuador,Ivory Coast,Ecuador,Ibrahim Sangare,MID,False,13.0,1,0,0,0,5,0,0,0,0,0,5.0,5.6,15.6,True,inferred
+ivory_coast_ecuador,Ecuador,Ivory Coast,Kevin Rodriguez,FWD,False,13.0,0,1,0,0,5,0,0,0,0,0,0.0,4.0,9.0,True,inferred
+ivory_coast_ecuador,Ivory Coast,Ecuador,Odilon Kossounou,MID,False,1.0,1,0,0,0,5,0,0,0,0,0,5.0,0.4,10.4,True,inferred
+mexico_south_africa,Mexico,South Africa,Raúl Rangel,GK,True,95.0,2,0,0,0,10,0,0,0,40,0,10.0,30.3,90.3,True,xi
+mexico_south_africa,Mexico,South Africa,Israel Reyes,DEF,True,95.0,2,0,0,0,10,0,0,0,30,0,10.0,42.0,92.0,True,xi
+mexico_south_africa,Mexico,South Africa,César Montes,DEF,True,95.0,2,0,0,0,10,0,0,-20,30,0,10.0,42.0,72.0,True,xi
+mexico_south_africa,Mexico,South Africa,Johan Vásquez,DEF,True,95.0,2,0,0,0,10,0,0,0,30,0,10.0,42.0,92.0,True,xi
+mexico_south_africa,Mexico,South Africa,Jesús Gallardo,DEF,True,95.0,2,0,0,0,10,0,0,0,30,0,10.0,42.0,92.0,True,xi
+mexico_south_africa,Mexico,South Africa,Érik Lira,MID,True,76.0,2,0,0,1,10,0,30,0,10,0,10.0,32.9,92.9,True,xi
+mexico_south_africa,Mexico,South Africa,Roberto Alvarado,MID,True,95.0,2,0,0,1,10,0,30,0,10,0,10.0,41.1,101.1,True,xi
+mexico_south_africa,Mexico,South Africa,Brian Gutiérrez,MID,True,66.0,2,0,0,0,10,0,0,-10,10,0,10.0,28.6,48.6,True,xi
+mexico_south_africa,Mexico,South Africa,Álvaro Fidalgo,MID,True,66.0,2,0,0,0,10,0,0,0,10,0,10.0,28.6,58.6,True,xi
+mexico_south_africa,Mexico,South Africa,Julián Quiñones,MID,True,79.0,2,0,1,0,10,60,0,0,10,0,10.0,34.2,124.2,True,xi
+mexico_south_africa,Mexico,South Africa,Raul Jiménez,FWD,True,76.0,2,0,1,0,10,60,0,0,0,0,10.0,23.6,103.6,True,xi
+mexico_south_africa,South Africa,Mexico,Ronwen Williams,GK,True,95.0,0,2,0,0,10,0,0,0,0,-10,0.0,30.3,30.3,True,xi
+mexico_south_africa,South Africa,Mexico,Nkosinathi Sibisi,DEF,True,95.0,0,2,0,0,10,0,0,-10,0,-10,0.0,42.0,32.0,True,xi
+mexico_south_africa,South Africa,Mexico,Ime Okon,DEF,True,95.0,0,2,0,0,10,0,0,0,0,-10,0.0,42.0,42.0,True,xi
+mexico_south_africa,South Africa,Mexico,Mbekezeli Mbokazi,DEF,True,95.0,0,2,0,0,10,0,0,0,0,-10,0.0,42.0,42.0,True,xi
+mexico_south_africa,South Africa,Mexico,Khuliso Mudau,DEF,True,95.0,0,2,0,0,10,0,0,0,0,-10,0.0,42.0,42.0,True,xi
+mexico_south_africa,South Africa,Mexico,Aubrey Maphosa Modiba,DEF,True,76.0,0,2,0,0,10,0,0,0,0,-10,0.0,33.6,33.6,True,xi
+mexico_south_africa,South Africa,Mexico,Teboho Mokoena,MID,True,95.0,0,2,0,0,10,0,0,-10,0,-6,0.0,41.1,35.1,True,xi
+mexico_south_africa,South Africa,Mexico,Sphephelo Sithole,MID,True,95.0,0,2,0,0,10,0,0,-20,0,-6,0.0,41.1,25.1,True,xi
+mexico_south_africa,South Africa,Mexico,Jayden Adams,MID,True,61.0,0,2,0,0,10,0,0,0,0,-6,0.0,26.4,30.4,True,xi
+mexico_south_africa,South Africa,Mexico,Iqraam Rayners,FWD,True,76.0,0,2,0,0,10,0,0,0,0,0,0.0,23.6,33.6,True,xi
+mexico_south_africa,South Africa,Mexico,Lyle Foster,FWD,True,56.0,0,2,0,0,10,0,0,0,0,0,0.0,17.4,27.4,True,xi
+mexico_south_africa,South Africa,Mexico,Thalente Mbatha,MID,False,39.0,0,2,0,0,5,0,0,0,0,-6,0.0,16.9,15.9,True,inferred
+mexico_south_africa,South Africa,Mexico,Themba Zwane,MID,False,34.0,0,2,0,0,5,0,0,-20,0,-6,0.0,14.7,-6.3,True,inferred
+mexico_south_africa,Mexico,South Africa,Luis Chávez,MID,False,29.0,2,0,0,0,5,0,0,0,0,0,5.0,12.5,22.5,True,inferred
+mexico_south_africa,Mexico,South Africa,Gilberto Mora,MID,False,29.0,2,0,0,0,5,0,0,0,0,0,5.0,12.5,22.5,True,inferred
+mexico_south_africa,Mexico,South Africa,Edson Álvarez,MID,False,19.0,2,0,0,0,5,0,0,0,0,0,5.0,8.2,18.2,True,inferred
+mexico_south_africa,Mexico,South Africa,Armando González,MID,False,19.0,2,0,0,0,5,0,0,0,0,0,5.0,8.2,18.2,True,inferred
+mexico_south_africa,South Africa,Mexico,Evidence Makgopa,MID,False,19.0,0,2,0,0,5,0,0,0,0,-6,0.0,8.2,7.2,True,inferred
+mexico_south_africa,South Africa,Mexico,Oswin Appollis,MID,False,19.0,0,2,0,0,5,0,0,0,0,-6,0.0,8.2,7.2,True,inferred
+mexico_south_africa,Mexico,South Africa,Alexis Vega,FWD,False,16.0,2,0,0,0,5,0,0,0,0,0,5.0,5.0,15.0,True,inferred
+netherlands_japan,Netherlands,Japan,Verbruggen,GK,True,97.0,2,2,0,0,10,0,0,0,0,-10,5.0,30.9,35.9,True,xi
+netherlands_japan,Netherlands,Japan,Dumfries,DEF,True,97.0,2,2,0,0,10,0,0,0,0,-10,5.0,42.9,47.9,True,xi
+netherlands_japan,Netherlands,Japan,van Hecke,DEF,True,97.0,2,2,0,0,10,0,0,0,0,-10,5.0,42.9,47.9,True,xi
+netherlands_japan,Netherlands,Japan,van Dijk,DEF,True,97.0,2,2,1,0,10,60,0,0,0,-10,5.0,42.9,107.9,True,xi
+netherlands_japan,Netherlands,Japan,van de Ven,DEF,True,97.0,2,2,0,0,10,0,0,-10,0,-10,5.0,42.9,37.9,True,xi
+netherlands_japan,Netherlands,Japan,Reijnders,MID,True,70.0,2,2,0,0,10,0,0,0,0,-6,5.0,30.3,39.3,True,xi
+netherlands_japan,Netherlands,Japan,de Jong,MID,True,97.0,2,2,0,0,10,0,0,0,0,-6,5.0,42.0,51.0,True,xi
+netherlands_japan,Netherlands,Japan,Gravenberch,MID,True,81.0,2,2,0,2,10,0,60,0,0,-6,5.0,35.0,104.0,True,xi
+netherlands_japan,Netherlands,Japan,Summerville,FWD,True,70.0,2,2,1,0,10,60,0,-10,0,0,5.0,21.7,86.7,True,xi
+netherlands_japan,Netherlands,Japan,Malen,FWD,True,70.0,2,2,0,0,10,0,0,0,0,0,5.0,21.7,36.7,True,xi
+netherlands_japan,Netherlands,Japan,Gakpo. (,FWD,True,85.0,2,2,0,0,10,0,0,0,0,0,5.0,26.3,41.3,True,xi
+netherlands_japan,Japan,Netherlands,Zion Suzuki,GK,True,97.0,2,2,0,0,10,0,0,0,0,-10,5.0,30.9,35.9,True,xi
+netherlands_japan,Japan,Netherlands,Hiroki Ito,DEF,True,97.0,2,2,0,0,10,0,0,0,0,-10,5.0,42.9,47.9,True,xi
+netherlands_japan,Japan,Netherlands,Taniguchi,DEF,True,97.0,2,2,0,0,10,0,0,0,0,-10,5.0,42.9,47.9,True,xi
+netherlands_japan,Japan,Netherlands,Watanabe,DEF,True,75.0,2,2,0,0,10,0,0,0,0,-10,5.0,33.2,38.2,True,xi
+netherlands_japan,Japan,Netherlands,Doan,MID,True,75.0,2,2,0,0,10,0,0,0,0,-6,5.0,32.5,41.5,True,xi
+netherlands_japan,Japan,Netherlands,Sano,MID,True,97.0,2,2,0,0,10,0,0,0,0,-6,5.0,42.0,51.0,True,xi
+netherlands_japan,Japan,Netherlands,Kamada,MID,True,97.0,2,2,1,0,10,60,0,0,0,-6,5.0,42.0,111.0,True,xi
+netherlands_japan,Japan,Netherlands,Nakamura,MID,True,97.0,2,2,1,0,10,60,0,0,0,-6,5.0,42.0,111.0,True,xi
+netherlands_japan,Japan,Netherlands,Kubo,FWD,True,75.0,2,2,0,1,10,0,30,0,0,0,5.0,23.2,68.2,True,xi
+netherlands_japan,Japan,Netherlands,Ueda,FWD,True,84.0,2,2,0,0,10,0,0,0,0,0,5.0,26.0,41.0,True,xi
+netherlands_japan,Japan,Netherlands,Maeda. (,FWD,True,66.0,2,2,0,0,10,0,0,0,0,0,5.0,20.5,35.5,True,xi
+netherlands_japan,Japan,Netherlands,Junya Ito,FWD,False,31.0,2,2,0,1,5,0,30,0,0,0,2.5,9.6,47.1,True,inferred
+netherlands_japan,Netherlands,Japan,Teun Koopmeiners,MID,False,27.0,2,2,0,0,5,0,0,0,0,-6,2.5,11.7,13.2,True,inferred
+netherlands_japan,Netherlands,Japan,Quinten Timber,MID,False,27.0,2,2,0,0,5,0,0,0,0,-6,2.5,11.7,13.2,True,inferred
+netherlands_japan,Netherlands,Japan,Memphis Depay,FWD,False,27.0,2,2,0,0,5,0,0,-10,0,0,2.5,8.4,5.9,True,inferred
+netherlands_japan,Japan,Netherlands,Yukinari Sugawara,MID,False,22.0,2,2,0,0,5,0,0,0,0,-6,2.5,9.5,11.0,True,inferred
+netherlands_japan,Japan,Netherlands,Koki Ogawa,MID,False,22.0,2,2,0,0,5,0,0,0,0,-6,2.5,9.5,11.0,True,inferred
+netherlands_japan,Japan,Netherlands,Takehiro Tomiyasu,DEF,False,22.0,2,2,0,0,5,0,0,0,0,-10,2.5,9.7,7.2,True,inferred
+netherlands_japan,Netherlands,Japan,Nathan Ake,DEF,False,16.0,2,2,0,0,5,0,0,0,0,-10,2.5,7.1,4.6,True,inferred
+netherlands_japan,Japan,Netherlands,Kento Shiogai,MID,False,13.0,2,2,0,0,5,0,0,0,0,-6,2.5,5.6,7.1,True,inferred
+netherlands_japan,Netherlands,Japan,Brian Brobbey,MID,False,12.0,2,2,0,0,5,0,0,0,0,-6,2.5,5.2,6.7,True,inferred
+qatar_switzerland,Qatar,Switzerland,Mahmud Abunada,GK,True,94.0,1,1,0,0,10,0,0,-10,0,-5,5.0,30.0,30.0,True,xi
+qatar_switzerland,Qatar,Switzerland,Ayoub Al Oui,DEF,True,60.0,1,1,0,0,10,0,0,0,0,-5,5.0,26.5,36.5,True,xi
+qatar_switzerland,Qatar,Switzerland,Pedro Miguel,DEF,True,94.0,1,1,0,0,10,0,0,0,0,-5,5.0,41.6,51.6,True,xi
+qatar_switzerland,Qatar,Switzerland,Boualem Khoukhi,DEF,True,94.0,1,1,0,0,10,0,0,0,0,-5,5.0,41.6,51.6,True,xi
+qatar_switzerland,Qatar,Switzerland,Homam Elamin,DEF,True,94.0,1,1,0,0,10,0,0,0,0,-5,5.0,41.6,51.6,True,xi
+qatar_switzerland,Qatar,Switzerland,Jassem Gaber,MID,True,60.0,1,1,0,0,10,0,0,-10,0,-3,5.0,26.0,28.0,True,xi
+qatar_switzerland,Qatar,Switzerland,Assim Madibo,MID,True,78.0,1,1,0,0,10,0,0,0,0,-3,5.0,33.8,45.8,True,xi
+qatar_switzerland,Qatar,Switzerland,Issa Laye,MID,True,94.0,1,1,0,0,10,0,0,0,0,-3,5.0,40.7,52.7,True,xi
+qatar_switzerland,Qatar,Switzerland,Edmílson Junior,FWD,True,88.0,1,1,0,0,10,0,0,0,0,0,5.0,27.3,42.3,True,xi
+qatar_switzerland,Qatar,Switzerland,Yusuf Abdurisag,FWD,True,60.0,1,1,0,0,10,0,0,0,0,0,5.0,18.6,33.6,True,xi
+qatar_switzerland,Qatar,Switzerland,Akram Afif,FWD,True,94.0,1,1,0,0,10,0,0,0,0,0,5.0,29.1,44.1,True,xi
+qatar_switzerland,Switzerland,Qatar,Gregor Kobel,GK,True,94.0,1,1,0,0,10,0,0,0,0,-5,5.0,30.0,40.0,True,xi
+qatar_switzerland,Switzerland,Qatar,Denis Zakaria,DEF,True,94.0,1,1,0,0,10,0,0,-10,0,-5,5.0,41.6,41.6,True,xi
+qatar_switzerland,Switzerland,Qatar,Nico Elvedi,DEF,True,94.0,1,1,0,0,10,0,0,0,0,-5,5.0,41.6,51.6,True,xi
+qatar_switzerland,Switzerland,Qatar,Manuel Akanji,DEF,True,94.0,1,1,0,0,10,0,0,0,0,-5,5.0,41.6,51.6,True,xi
+qatar_switzerland,Switzerland,Qatar,Ricardo Rodríguez,DEF,True,89.0,1,1,0,0,10,0,0,0,0,-5,5.0,39.4,49.4,True,xi
+qatar_switzerland,Switzerland,Qatar,Michel Aebischer,MID,True,65.0,1,1,0,0,10,0,0,0,0,-3,5.0,28.1,40.1,True,xi
+qatar_switzerland,Switzerland,Qatar,Granit Xhaka,MID,True,94.0,1,1,0,0,10,0,0,0,0,-3,5.0,40.7,52.7,True,xi
+qatar_switzerland,Switzerland,Qatar,Remo Freuler,MID,True,89.0,1,1,0,0,10,0,0,0,0,-3,5.0,38.5,50.5,True,xi
+qatar_switzerland,Switzerland,Qatar,Dan Ndoye,FWD,True,65.0,1,1,0,0,10,0,0,0,0,0,5.0,20.1,35.1,True,xi
+qatar_switzerland,Switzerland,Qatar,Breel Embolo,FWD,True,94.0,1,1,1,0,10,60,0,0,0,0,5.0,29.1,104.1,True,xi
+qatar_switzerland,Switzerland,Qatar,Rubén Vargas,FWD,True,79.0,1,1,0,0,10,0,0,0,0,0,5.0,24.5,39.5,True,xi
+qatar_switzerland,Qatar,Switzerland,Ahmed Fathi,MID,False,34.0,1,1,0,0,5,0,0,0,0,-3,2.5,14.7,19.2,True,inferred
+qatar_switzerland,Qatar,Switzerland,Karim Boudiaf,MID,False,34.0,1,1,0,0,5,0,0,0,0,-3,2.5,14.7,19.2,True,inferred
+qatar_switzerland,Qatar,Switzerland,Ahmed Alaaeldin,MID,False,34.0,1,1,0,0,5,0,0,0,0,-3,2.5,14.7,19.2,True,inferred
+qatar_switzerland,Switzerland,Qatar,Johan Manzambi,MID,False,29.0,1,1,0,0,5,0,0,0,0,-3,2.5,12.5,17.0,True,inferred
+qatar_switzerland,Switzerland,Qatar,Fabian Rieder,FWD,False,29.0,1,1,0,0,5,0,0,0,0,0,2.5,9.0,16.5,True,inferred
+qatar_switzerland,Qatar,Switzerland,Mohamed Al Mannai,MID,False,16.0,1,1,0,0,5,0,0,0,0,-3,2.5,6.9,11.4,True,inferred
+qatar_switzerland,Switzerland,Qatar,Zeki Amdouni,MID,False,15.0,1,1,0,0,5,0,0,0,0,-3,2.5,6.5,11.0,True,inferred
+qatar_switzerland,Qatar,Switzerland,Hassan Al Haidos,MID,False,6.0,1,1,0,0,5,0,0,0,0,-3,2.5,2.6,7.1,True,inferred
+qatar_switzerland,Switzerland,Qatar,Miro Muheim,MID,False,5.0,1,1,0,0,5,0,0,-20,0,-3,2.5,2.2,-13.3,True,inferred
+qatar_switzerland,Switzerland,Qatar,Ardon Jashari,FWD,False,5.0,1,1,0,0,5,0,0,0,0,0,2.5,1.5,9.0,True,inferred
+south_korea_czechia,South Korea,Czechia,Seung-Gyu Kim,GK,True,97.0,2,1,0,0,10,0,0,0,0,-5,10.0,30.9,45.9,True,xi
+south_korea_czechia,South Korea,Czechia,Han-Beom Lee,DEF,True,97.0,2,1,0,0,10,0,0,0,0,-5,10.0,42.9,57.9,True,xi
+south_korea_czechia,South Korea,Czechia,Min-Jae Kim,DEF,True,97.0,2,1,0,0,10,0,0,0,0,-5,10.0,42.9,57.9,True,xi
+south_korea_czechia,South Korea,Czechia,Gi-Hyuk Lee,DEF,True,97.0,2,1,0,0,10,0,0,-10,0,-5,10.0,42.9,47.9,True,xi
+south_korea_czechia,South Korea,Czechia,Young-Woo Seol,MID,True,97.0,2,1,0,0,10,0,0,0,0,-3,10.0,42.0,59.0,True,xi
+south_korea_czechia,South Korea,Czechia,In-Beom Hwang,MID,True,84.0,2,1,1,1,10,60,30,0,0,-3,10.0,36.3,143.3,True,xi
+south_korea_czechia,South Korea,Czechia,Seung-Ho Paik,MID,True,84.0,2,1,0,0,10,0,0,0,0,-3,10.0,36.3,53.3,True,xi
+south_korea_czechia,South Korea,Czechia,Tae-Seok Lee,MID,True,69.0,2,1,0,0,10,0,0,0,0,-3,10.0,29.9,46.9,True,xi
+south_korea_czechia,South Korea,Czechia,Kang-In Lee,MID,True,97.0,2,1,0,1,10,0,30,0,0,-3,10.0,42.0,89.0,True,xi
+south_korea_czechia,South Korea,Czechia,Jae-Sung Lee,MID,True,62.0,2,1,0,0,10,0,0,0,0,-3,10.0,26.8,43.8,True,xi
+south_korea_czechia,South Korea,Czechia,Heung-Min Son,FWD,True,69.0,2,1,0,0,10,0,0,0,0,0,10.0,21.4,41.4,True,xi
+south_korea_czechia,Czechia,South Korea,Matej Kovár,GK,True,97.0,1,2,0,0,10,0,0,0,0,-10,0.0,30.9,30.9,True,xi
+south_korea_czechia,Czechia,South Korea,Stepán Chaloupek,DEF,True,97.0,1,2,0,0,10,0,0,0,0,-10,0.0,42.9,42.9,True,xi
+south_korea_czechia,Czechia,South Korea,Robin Hranác,DEF,True,97.0,1,2,0,0,10,0,0,0,0,-10,0.0,42.9,42.9,True,xi
+south_korea_czechia,Czechia,South Korea,Ladislav Krejcí,DEF,True,97.0,1,2,1,0,10,60,0,0,0,-10,0.0,42.9,102.9,True,xi
+south_korea_czechia,Czechia,South Korea,Vladimír Coufal,MID,True,97.0,1,2,0,1,10,0,30,0,0,-6,0.0,42.0,76.0,True,xi
+south_korea_czechia,Czechia,South Korea,Tomás Soucek,MID,True,97.0,1,2,0,0,10,0,0,0,0,-6,0.0,42.0,46.0,True,xi
+south_korea_czechia,Czechia,South Korea,Alexandr Sojka,MID,True,84.0,1,2,0,0,10,0,0,0,0,-6,0.0,36.3,40.3,True,xi
+south_korea_czechia,Czechia,South Korea,Jaroslav Zeleny,MID,True,97.0,1,2,0,0,10,0,0,0,0,-6,0.0,42.0,46.0,True,xi
+south_korea_czechia,Czechia,South Korea,Lukás Provod,MID,True,63.0,1,2,0,0,10,0,0,0,0,-6,0.0,27.3,31.3,True,xi
+south_korea_czechia,Czechia,South Korea,Pavel Sulc,MID,True,63.0,1,2,0,0,10,0,0,0,0,-6,0.0,27.3,31.3,True,xi
+south_korea_czechia,Czechia,South Korea,Patrik Schick,FWD,True,63.0,1,2,0,0,10,0,0,0,0,0,0.0,19.5,29.5,True,xi
+south_korea_czechia,South Korea,Czechia,Hee-Chan Hwang,FWD,False,35.0,2,1,0,0,5,0,0,0,0,0,5.0,10.8,20.8,True,inferred
+south_korea_czechia,Czechia,South Korea,Adam Hlozek,MID,False,34.0,1,2,0,0,5,0,0,0,0,-6,0.0,14.7,13.7,True,inferred
+south_korea_czechia,Czechia,South Korea,Tomás Chory,MID,False,34.0,1,2,0,0,5,0,0,0,0,-6,0.0,14.7,13.7,True,inferred
+south_korea_czechia,Czechia,South Korea,Michal Sadílek,MID,False,34.0,1,2,0,0,5,0,0,0,0,-6,0.0,14.7,13.7,True,inferred
+south_korea_czechia,South Korea,Czechia,Ji-Sung Eom,MID,False,28.0,2,1,0,0,5,0,0,0,0,-3,5.0,12.1,19.1,True,inferred
+south_korea_czechia,South Korea,Czechia,Hyun-Gyu Oh,MID,False,28.0,2,1,1,0,5,60,0,0,0,-3,5.0,12.1,79.1,True,inferred
+south_korea_czechia,South Korea,Czechia,Jin-Seob Park,MID,False,13.0,2,1,0,0,5,0,0,0,0,-3,5.0,5.6,12.6,True,inferred
+south_korea_czechia,Czechia,South Korea,Mojmír Chytil,MID,False,13.0,1,2,0,0,5,0,0,0,0,-6,0.0,5.6,4.6,True,inferred
+spain_capeverde,Spain,Cape Verde,Unai Simón,GK,True,96.0,0,0,0,0,10,0,0,0,40,0,5.0,30.6,85.6,True,xi
+spain_capeverde,Spain,Cape Verde,Llorente,DEF,True,96.0,0,0,0,0,10,0,0,0,30,0,5.0,42.5,87.5,True,xi
+spain_capeverde,Spain,Cape Verde,Cubarsí,DEF,True,96.0,0,0,0,0,10,0,0,0,30,0,5.0,42.5,87.5,True,xi
+spain_capeverde,Spain,Cape Verde,Laporte,DEF,True,96.0,0,0,0,0,10,0,0,0,30,0,5.0,42.5,87.5,True,xi
+spain_capeverde,Spain,Cape Verde,Cucurella,DEF,True,96.0,0,0,0,0,10,0,0,0,30,0,5.0,42.5,87.5,True,xi
+spain_capeverde,Spain,Cape Verde,Pedri,MID,True,96.0,0,0,0,0,10,0,0,-10,10,0,5.0,41.5,56.5,True,xi
+spain_capeverde,Spain,Cape Verde,Rodri,MID,True,87.0,0,0,0,0,10,0,0,0,10,0,5.0,37.6,62.6,True,xi
+spain_capeverde,Spain,Cape Verde,Fabián Ruiz,MID,True,71.0,0,0,0,0,10,0,0,0,10,0,5.0,30.7,55.7,True,xi
+spain_capeverde,Spain,Cape Verde,Torres,FWD,True,81.0,0,0,0,0,10,0,0,0,0,0,5.0,25.1,40.1,True,xi
+spain_capeverde,Spain,Cape Verde,Oyarzabal,FWD,True,96.0,0,0,0,0,10,0,0,0,0,0,5.0,29.7,44.7,True,xi
+spain_capeverde,Spain,Cape Verde,Gavi,FWD,True,71.0,0,0,0,0,10,0,0,0,0,0,5.0,22.0,37.0,True,xi
+spain_capeverde,Cape Verde,Spain,Vozinha,GK,True,96.0,0,0,0,0,10,0,0,0,40,0,5.0,30.6,85.6,True,xi
+spain_capeverde,Cape Verde,Spain,Steven Moreira,DEF,True,96.0,0,0,0,0,10,0,0,0,30,0,5.0,42.5,87.5,True,xi
+spain_capeverde,Cape Verde,Spain,Pico Lopes,DEF,True,96.0,0,0,0,0,10,0,0,0,30,0,5.0,42.5,87.5,True,xi
+spain_capeverde,Cape Verde,Spain,Diney Borges,DEF,True,96.0,0,0,0,0,10,0,0,0,30,0,5.0,42.5,87.5,True,xi
+spain_capeverde,Cape Verde,Spain,Jovane Cabral,DEF,True,61.0,0,0,0,0,10,0,0,0,30,0,5.0,27.0,72.0,True,xi
+spain_capeverde,Cape Verde,Spain,Kevin Pina,MID,True,96.0,0,0,0,0,10,0,0,0,10,0,5.0,41.5,66.5,True,xi
+spain_capeverde,Cape Verde,Spain,Laros Duarte,MID,True,61.0,0,0,0,0,10,0,0,0,10,0,5.0,26.4,51.4,True,xi
+spain_capeverde,Cape Verde,Spain,Ryan Mendes,MID,True,96.0,0,0,0,0,10,0,0,0,10,0,5.0,41.5,66.5,True,xi
+spain_capeverde,Cape Verde,Spain,Jamiro Monteiro,MID,True,79.0,0,0,0,0,10,0,0,0,10,0,5.0,34.2,59.2,True,xi
+spain_capeverde,Cape Verde,Spain,Sidny Cabral,MID,True,76.0,0,0,0,0,10,0,0,-10,10,0,5.0,32.9,47.9,True,xi
+spain_capeverde,Cape Verde,Spain,Dailon Livramento,FWD,True,61.0,0,0,0,0,10,0,0,0,0,0,5.0,18.9,33.9,True,xi
+spain_capeverde,Cape Verde,Spain,Willy Semedo,MID,False,35.0,0,0,0,0,5,0,0,0,0,0,2.5,15.1,22.6,True,inferred
+spain_capeverde,Cape Verde,Spain,Nuno da Costa,MID,False,35.0,0,0,0,0,5,0,0,0,0,0,2.5,15.1,22.6,True,inferred
+spain_capeverde,Cape Verde,Spain,Deroy Duarte,MID,False,35.0,0,0,0,0,5,0,0,0,0,0,2.5,15.1,22.6,True,inferred
+spain_capeverde,Spain,Cape Verde,Lamine Yamal,MID,False,25.0,0,0,0,0,5,0,0,0,0,0,2.5,10.8,18.3,True,inferred
+spain_capeverde,Spain,Cape Verde,Mikel Merino,MID,False,25.0,0,0,0,0,5,0,0,0,0,0,2.5,10.8,18.3,True,inferred
+spain_capeverde,Cape Verde,Spain,Joao Paulo Fernandes,MID,False,20.0,0,0,0,0,5,0,0,0,0,0,2.5,8.7,16.2,True,inferred
+spain_capeverde,Cape Verde,Spain,Telmo Arcanjo,MID,False,17.0,0,0,0,0,5,0,0,0,0,0,2.5,7.4,14.9,True,inferred
+spain_capeverde,Spain,Cape Verde,Dani Olmo,MID,False,15.0,0,0,0,0,5,0,0,0,0,0,2.5,6.5,14.0,True,inferred
+spain_capeverde,Spain,Cape Verde,Nico Williams,MID,False,9.0,0,0,0,0,5,0,0,0,0,0,2.5,3.9,11.4,True,inferred
+sweden_tunisia,Sweden,Tunisia,Nordfeldt,GK,True,90.0,5,1,0,0,10,0,0,0,0,-5,10.0,28.7,43.7,True,xi
+sweden_tunisia,Sweden,Tunisia,Lagerbielke,DEF,True,90.0,5,1,0,0,10,0,0,0,0,-5,10.0,39.8,54.8,True,xi
+sweden_tunisia,Sweden,Tunisia,Hien,DEF,True,90.0,5,1,0,0,10,0,0,0,0,-5,10.0,39.8,54.8,True,xi
+sweden_tunisia,Sweden,Tunisia,Lindelöf,DEF,True,90.0,5,1,0,0,10,0,0,0,0,-5,10.0,39.8,54.8,True,xi
+sweden_tunisia,Sweden,Tunisia,Bernhardsson,MID,True,90.0,5,1,0,0,10,0,0,0,0,-3,10.0,38.9,55.9,True,xi
+sweden_tunisia,Sweden,Tunisia,Karlström,MID,True,84.0,5,1,0,0,10,0,0,0,0,-3,10.0,36.3,53.3,True,xi
+sweden_tunisia,Sweden,Tunisia,Ayari,MID,True,90.0,5,1,2,0,10,120,0,0,0,-3,10.0,38.9,175.9,True,xi
+sweden_tunisia,Sweden,Tunisia,Gudmundsson,MID,True,64.0,5,1,0,0,10,0,0,0,0,-3,10.0,27.7,44.7,True,xi
+sweden_tunisia,Sweden,Tunisia,Nygren,MID,True,64.0,5,1,0,0,10,0,0,0,0,-3,10.0,27.7,44.7,True,xi
+sweden_tunisia,Sweden,Tunisia,Gyökeres,FWD,True,90.0,5,1,1,1,10,60,30,0,0,0,10.0,27.9,137.9,True,xi
+sweden_tunisia,Sweden,Tunisia,Isak,FWD,True,90.0,5,1,1,2,10,60,60,0,0,0,10.0,27.9,167.9,True,xi
+sweden_tunisia,Tunisia,Sweden,Chamakh,GK,True,90.0,1,5,0,0,10,0,0,0,0,-25,0.0,28.7,13.7,True,xi
+sweden_tunisia,Tunisia,Sweden,Rekik,DEF,True,90.0,1,5,1,0,10,60,0,0,0,-25,0.0,39.8,84.8,True,xi
+sweden_tunisia,Tunisia,Sweden,Talbi,DEF,True,90.0,1,5,0,0,10,0,0,0,0,-25,0.0,39.8,24.8,True,xi
+sweden_tunisia,Tunisia,Sweden,Ben Hamida,DEF,True,90.0,1,5,0,0,10,0,0,0,0,-25,0.0,39.8,24.8,True,xi
+sweden_tunisia,Tunisia,Sweden,Valery,MID,True,72.0,1,5,0,0,10,0,0,0,0,-15,0.0,31.2,26.2,True,xi
+sweden_tunisia,Tunisia,Sweden,Khedira,MID,True,84.0,1,5,0,0,10,0,0,-10,0,-15,0.0,36.3,21.3,True,xi
+sweden_tunisia,Tunisia,Sweden,Skhiri,MID,True,72.0,1,5,0,0,10,0,0,0,0,-15,0.0,31.2,26.2,True,xi
+sweden_tunisia,Tunisia,Sweden,Hannibal Mejbri,MID,True,90.0,1,5,0,1,10,0,30,0,0,-15,0.0,38.9,63.9,True,xi
+sweden_tunisia,Tunisia,Sweden,Abdi,MID,True,90.0,1,5,0,0,10,0,0,0,0,-15,0.0,38.9,33.9,True,xi
+sweden_tunisia,Tunisia,Sweden,Saad,FWD,True,72.0,1,5,0,0,10,0,0,0,0,0,0.0,22.3,32.3,True,xi
+sweden_tunisia,Tunisia,Sweden,Ben Slimane,FWD,True,84.0,1,5,0,0,10,0,0,0,0,0,0.0,26.0,36.0,True,xi
+sweden_tunisia,Sweden,Tunisia,Elliot Stroud,MID,False,26.0,5,1,0,0,5,0,0,0,0,-3,5.0,11.3,18.3,True,inferred
+sweden_tunisia,Sweden,Tunisia,Lucas Bergvall,MID,False,26.0,5,1,0,1,5,0,30,0,0,-3,5.0,11.3,48.3,True,inferred
+sweden_tunisia,Tunisia,Sweden,Elias Achouri,MID,False,18.0,1,5,0,0,5,0,0,0,0,-15,0.0,7.8,-2.2,True,inferred
+sweden_tunisia,Tunisia,Sweden,Sebastian Tounekti,MID,False,18.0,1,5,0,0,5,0,0,0,0,-15,0.0,7.8,-2.2,True,inferred
+sweden_tunisia,Tunisia,Sweden,Hadj Mahmoud,MID,False,18.0,1,5,0,0,5,0,0,0,0,-15,0.0,7.8,-2.2,True,inferred
+sweden_tunisia,Sweden,Tunisia,Mattias Svanberg,MID,False,6.0,5,1,1,0,5,60,0,0,0,-3,5.0,2.6,69.6,True,inferred
+sweden_tunisia,Tunisia,Sweden,Ismael Gharbi,MID,False,6.0,1,5,0,0,5,0,0,0,0,-15,0.0,2.6,-7.4,True,inferred
+sweden_tunisia,Tunisia,Sweden,Firas Chaouat,MID,False,6.0,1,5,0,0,5,0,0,0,0,-15,0.0,2.6,-7.4,True,inferred
+usa_paraguay,USA,Paraguay,Matt Freese,GK,True,100.0,4,1,0,0,10,0,0,0,0,-5,10.0,31.9,46.9,True,xi
+usa_paraguay,USA,Paraguay,Alex Freeman,DEF,True,100.0,4,1,0,1,10,0,30,0,0,-5,10.0,44.2,89.2,True,xi
+usa_paraguay,USA,Paraguay,Chris Richards,DEF,True,100.0,4,1,0,0,10,0,0,0,0,-5,10.0,44.2,59.2,True,xi
+usa_paraguay,USA,Paraguay,Tim Ream,DEF,True,100.0,4,1,0,0,10,0,0,0,0,-5,10.0,44.2,59.2,True,xi
+usa_paraguay,USA,Paraguay,Antonee Robinson,DEF,True,100.0,4,1,0,0,10,0,0,0,0,-5,10.0,44.2,59.2,True,xi
+usa_paraguay,USA,Paraguay,Tyler Adams,MID,True,100.0,4,1,0,0,10,0,0,-10,0,-3,10.0,43.3,50.3,True,xi
+usa_paraguay,USA,Paraguay,Weston McKennie,MID,True,100.0,4,1,0,0,10,0,0,0,0,-3,10.0,43.3,60.3,True,xi
+usa_paraguay,USA,Paraguay,Malik Tillman,MID,True,82.0,4,1,0,1,10,0,30,0,0,-3,10.0,35.5,82.5,True,xi
+usa_paraguay,USA,Paraguay,Sergiño Dest,FWD,True,72.0,4,1,0,0,10,0,0,0,0,0,10.0,22.3,42.3,True,xi
+usa_paraguay,USA,Paraguay,Folarin Balogun,FWD,True,72.0,4,1,2,0,10,120,0,0,0,0,10.0,22.3,162.3,True,xi
+usa_paraguay,USA,Paraguay,Christian Pulisic,FWD,True,46.0,4,1,0,1,10,0,30,0,0,0,10.0,14.3,64.3,True,xi
+usa_paraguay,Paraguay,USA,Orlando Gill,GK,True,100.0,1,4,0,0,10,0,0,0,0,-20,0.0,31.9,21.9,True,xi
+usa_paraguay,Paraguay,USA,Juan Cáceres,DEF,True,79.0,1,4,0,0,10,0,0,-10,0,-20,0.0,34.9,14.9,True,xi
+usa_paraguay,Paraguay,USA,Gustavo Gómez,DEF,True,100.0,1,4,0,0,10,0,0,0,0,-20,0.0,44.2,34.2,True,xi
+usa_paraguay,Paraguay,USA,Omar Alderete,DEF,True,100.0,1,4,0,0,10,0,0,0,0,-20,0.0,44.2,34.2,True,xi
+usa_paraguay,Paraguay,USA,Júnior Alonso,DEF,True,100.0,1,4,0,0,10,0,0,-10,0,-20,0.0,44.2,24.2,True,xi
+usa_paraguay,Paraguay,USA,Miguel Almirón,MID,True,79.0,1,4,0,0,10,0,0,-10,0,-12,0.0,34.2,22.2,True,xi
+usa_paraguay,Paraguay,USA,Diego Gómez,MID,True,79.0,1,4,0,0,10,0,0,-10,0,-12,0.0,34.2,22.2,True,xi
+usa_paraguay,Paraguay,USA,Andrés Cubas,MID,True,100.0,1,4,0,0,10,0,0,0,0,-12,0.0,43.3,41.3,True,xi
+usa_paraguay,Paraguay,USA,Damián Bobadilla,MID,True,46.0,1,4,0,0,10,0,0,-20,0,-12,0.0,19.9,-2.1,True,xi
+usa_paraguay,Paraguay,USA,Julio Enciso,FWD,True,100.0,1,4,0,1,10,0,30,0,0,0,0.0,31.0,71.0,True,xi
+usa_paraguay,Paraguay,USA,Antonio Sanabria,FWD,True,62.0,1,4,0,0,10,0,0,0,0,0,0.0,19.2,29.2,True,xi
+usa_paraguay,Paraguay,USA,Mauricio,MID,False,54.0,1,4,1,0,5,60,0,0,0,-12,0.0,23.4,76.4,True,inferred
+usa_paraguay,USA,Paraguay,Sebastian Berhalter,MID,False,54.0,4,1,0,0,5,0,0,0,0,-3,10.0,23.4,35.4,True,inferred
+usa_paraguay,Paraguay,USA,Álex Arce,MID,False,38.0,1,4,0,0,5,0,0,-10,0,-12,0.0,16.4,-0.6,True,inferred
+usa_paraguay,USA,Paraguay,Ricardo Pepi,MID,False,28.0,4,1,0,0,5,0,0,0,0,-3,5.0,12.1,19.1,True,inferred
+usa_paraguay,USA,Paraguay,Timothy Weah,MID,False,28.0,4,1,0,0,5,0,0,0,0,-3,5.0,12.1,19.1,True,inferred
+usa_paraguay,Paraguay,USA,Ramón Sosa,MID,False,21.0,1,4,0,0,5,0,0,0,0,-12,0.0,9.1,2.1,True,inferred
+usa_paraguay,Paraguay,USA,Gustavo Velázquez,MID,False,21.0,1,4,0,0,5,0,0,0,0,-12,0.0,9.1,2.1,True,inferred
+usa_paraguay,Paraguay,USA,Alejandro Romero,MID,False,21.0,1,4,0,0,5,0,0,0,0,-12,0.0,9.1,2.1,True,inferred
+usa_paraguay,USA,Paraguay,Giovanni Reyna,MID,False,18.0,4,1,1,0,5,60,0,0,0,-3,5.0,7.8,74.8,True,inferred

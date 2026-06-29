@@ -1,0 +1,172 @@
+===============================================================================
+ LEARNING NOTES #1  —  My workflow + "what is a model, really?"
+ World Cup 2026 prediction project
+ Saved: 2026-06-05
+===============================================================================
+
+Why this file exists:
+  I (Keshav) don't want to just run whatever Claude suggests without
+  understanding it. This file captures the conversation where I asked
+  "how should my workflow be so I actually understand what's happening?"
+  plus the plain-language explanation of what a "model" is.
+  Read it at the start of a session to reload the basics, then continue.
+
+
+-------------------------------------------------------------------------------
+ PART 1 — MY WORKFLOW (how to stay in the driver's seat)
+-------------------------------------------------------------------------------
+
+Core idea:
+  My job is NOT to write code. My job is to understand every decision well
+  enough to explain it to someone else. If I can't explain WHY we did a step,
+  we went too fast and I'm allowed to stop and ask. Claude is a smart
+  assistant I supervise, not an oracle I obey.
+
+The loop to follow on every meaningful step:
+  1. Claude proposes + justifies  -> what we're doing and WHY, in plain words.
+  2. I interrogate it             -> ask at least one "why" before saying go.
+  3. I restate it back            -> one sentence in my own words:
+                                     "So we're doing X because Y."
+                                     If I can't, Claude explains again.
+  4. I predict the result         -> guess what will happen before we run.
+                                     Being wrong is where the learning is.
+  5. We run it, then compare      -> Claude explains any surprise.
+  6. It goes in the devlog        -> ideally I say the one-line lesson.
+
+Five power questions I can always ask:
+  - "Why this and not something simpler?"            (catches over-engineering)
+  - "What's the magic number here, and how would we replace it with something
+     learned?"                                        (a core project principle)
+  - "What would make this WRONG?"                     (surfaces assumptions)
+  - "Explain that like I'm not a coder."              (no hiding behind jargon)
+  - "What did we just learn, in one sentence?"        (forces the takeaway)
+
+The ultimate test = teach it back:
+  I write the tweets/blog posts from the devlog myself. If I sit down to
+  explain something and get stuck, that's the exact thing to come back and
+  ask about. Explaining it publicly is the proof I understood it.
+
+Practical guardrails:
+  - Read yesterday's devlog at the start of each session (reloads my context).
+  - Keep a running "questions I don't get" list; park them, circle back.
+  - Saying "stop, I don't follow" is the workflow WORKING, not failing.
+  - Batch the boring (just run scripts), gate the important (decisions,
+    chosen numbers, tradeoffs go through the loop above).
+
+
+-------------------------------------------------------------------------------
+ PART 2 — WHAT IS A MODEL, REALLY?
+-------------------------------------------------------------------------------
+
+A model is just a RECIPE that turns inputs into a prediction.
+  Put something in -> get a best guess out. Not magic, not certain.
+  Example: a weather model takes today's conditions -> "70% chance of rain."
+
+Two flavors:
+  1. Hand-made rule  = I pick the recipe myself.
+     -> our v0: "more FIFA ranking points = more likely to win," numbers
+        chosen by hand.
+  2. Learned rule    = show the computer lots of past examples, it figures
+        out the recipe itself.
+     -> our v1: fed it 50,000 real matches; it worked out on its own how
+        many goals each team scores/concedes. Nobody told it "France is good."
+
+DATA vs MODEL (the distinction people always blur):
+  - DATA  = the raw examples. The ingredients.
+            (in our project: fifaRank.csv, matches_played.csv, results.csv)
+  - MODEL = the rule we SQUEEZED OUT of the data. The lesson learned.
+  Analogy: read 10,000 recipes (DATA) and boil them down to a personal rule
+  "~1 egg per cup of flour" (MODEL). Once you have the rule you can throw the
+  cookbooks away and still predict.
+
+  My corrected one-line definition:
+    "A model is a rule, learned from a large dataset, that we use to predict
+     the outcome of a problem."
+
+
+-------------------------------------------------------------------------------
+ PART 3 — WHERE THE MODEL LIVES IN OUR PROJECT
+-------------------------------------------------------------------------------
+
+Flow:
+  matches_played.csv  -->  [ 03_model.py crunches it ]  -->  learned numbers
+     (the DATA)                                              (the MODEL)
+
+The model = two pieces:
+  1. The learned strengths: for every team, an "attack" number and a
+     "defense" number, plus one shared "home advantage" number.
+  2. The formula that uses them: feed in two teams -> look up their strengths
+     -> compute expected goals -> turn into "92% France win," etc.
+
+So 03_model.py is the RECIPE-WRITER. Data goes in, the model (the learned
+numbers) comes out. Then we use the model to predict new matches.
+
+
+-------------------------------------------------------------------------------
+ PART 4 — THE ACTUAL LEARNED NUMBERS (this table IS the model)
+-------------------------------------------------------------------------------
+
+Learned from 15,049 matches since 2010. (Generated by show_model.py.)
+
+  team             attack   defense
+  France            +1.24    -1.14
+  Spain             +1.45    -1.23
+  Iraq              +0.29    -0.48
+  Ivory Coast       +0.59    -0.80
+  Brazil            +1.29    -1.12
+  Argentina         +1.23    -1.49
+  Germany           +1.31    -0.87
+
+  home-field bonus = +0.236  ->  x1.27 more goals at home
+
+How to read it:
+  - Higher attack  = scores more goals.
+  - LOWER (more negative) defense = concedes fewer goals.
+  - The numbers are RELATIVE to a baseline team (here: Abkhazia, a tiny team
+    that sorts first alphabetically). So don't read them as absolute values --
+    COMPARE teams to each other.
+
+What the comparison shows (and why it's exciting):
+  - Best attack:  Spain (1.45) > Germany > Brazil > France ~ Argentina.
+  - Best defense: Argentina (-1.49) -- the 2022 world champions. Checks out.
+  - Weakest both: Iraq (attack 0.29, defense -0.48).
+  The model learned real football just from scorelines -- no human ranking.
+
+Why our predictions came out how they did:
+  - Spain 92% vs Iraq:  huge attack (1.45) vs the weakest defense (Iraq -0.48)
+    -> goals pile up -> very confident.
+  - France 71% vs Ivory Coast: France strong, but Ivory Coast is no minnow
+    (attack 0.59, defense -0.80) -> model hedges more -> less confident.
+
+Bonus lesson (project principle: never trust output you haven't looked at):
+  show_model.py printed a "plain meaning" column that labelled EVERY team
+  "scores a lot, leaks few." That was wrong -- it compared each team to the
+  minnow baseline, so everyone looked great. The raw numbers are fine; the
+  lazy auto-summary lied. A sloppy summary of a good model can still mislead.
+
+
+-------------------------------------------------------------------------------
+ WHERE WE LEFT OFF / CONTINUE HERE
+-------------------------------------------------------------------------------
+
+Open question Claude asked me (answer it to keep going):
+  "What do France's two numbers (+1.24 attack, -1.14 defense) tell you
+   about France?"
+
+Next concepts to understand (in order):
+  1. What a "probability" output really means (71% H / 19% D / 10% A).
+  2. What "calibration" means and why it's how we judge success
+     (when I say 80%, it should happen ~80% of the time).
+  3. What a "Brier score" is -- the number we use to grade predictions.
+     (Good to nail BEFORE we grade tonight's friendlies.)
+
+Files worth knowing:
+  03_model.py     -- builds the model (the recipe-writer).
+  show_model.py   -- prints the learned numbers (run: python3 show_model.py).
+  05_backtest.py  -- the "time machine" test that proved the model is
+                     well-calibrated on 3,343 past matches.
+  devlog/sesN.md  -- the per-session teaching log; read the latest to reload context.
+
+Reminder: run scripts with system  python3  (NOT the Homebrew python3,
+which is missing some packages).
+===============================================================================

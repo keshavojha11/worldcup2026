@@ -1,0 +1,77 @@
+timestamp_utc,date,home_team,away_team,neutral,p_home,p_draw,p_away,pick,model,home_score,away_score,result,ml_score
+2026-06-03T20:57:16+00:00,2026-06-04,France,Ivory Coast,False,0.805,0.116,0.079,home,v0_fifa_points,1.0,2.0,away,
+2026-06-03T20:57:16+00:00,2026-06-04,Spain,Iraq,False,0.85,0.099,0.051,home,v0_fifa_points,1.0,1.0,draw,
+2026-06-04T07:19:55+00:00,2026-06-04,France,Ivory Coast,False,0.708,0.193,0.099,home,v1_poisson,1.0,2.0,away,
+2026-06-04T07:19:55+00:00,2026-06-04,Spain,Iraq,False,0.918,0.063,0.019,home,v1_poisson,1.0,1.0,draw,
+2026-06-08T16:58:03+00:00,2026-06-24,Bosnia and Herzegovina,Qatar,True,0.459,0.278,0.263,home,v1_poisson,3.0,1.0,home,1-1
+2026-06-08T16:58:03+00:00,2026-06-24,Canada,Switzerland,False,0.275,0.278,0.447,away,v1_poisson,1.0,2.0,away,1-1
+2026-06-08T16:58:03+00:00,2026-06-24,South Africa,South Korea,True,0.218,0.297,0.485,away,v1_poisson,1.0,0.0,home,0-1
+2026-06-08T16:58:03+00:00,2026-06-24,Mexico,Czech Republic,False,0.48,0.285,0.236,home,v1_poisson,3.0,0.0,home,1-1
+2026-06-08T16:58:03+00:00,2026-06-23,Panama,Croatia,True,0.098,0.201,0.702,away,v1_poisson,,,,0-2
+2026-06-08T16:58:03+00:00,2026-06-23,England,Ghana,True,0.778,0.169,0.053,home,v1_poisson,,,,2-0
+2026-06-08T16:58:03+00:00,2026-06-23,Colombia,DR Congo,True,0.611,0.267,0.121,home,v1_poisson,,,,1-0
+2026-06-08T16:58:03+00:00,2026-06-22,Jordan,Algeria,True,0.197,0.249,0.554,away,v1_poisson,1.0,2.0,away,1-1
+2026-06-08T16:58:03+00:00,2026-06-24,Scotland,Brazil,True,0.129,0.228,0.644,away,v1_poisson,0.0,3.0,away,0-2
+2026-06-08T16:58:03+00:00,2026-06-22,Argentina,Austria,True,0.592,0.276,0.132,home,v1_poisson,2.0,0.0,home,1-0
+2026-06-08T16:58:03+00:00,2026-06-22,Norway,Senegal,True,0.423,0.293,0.284,home,v1_poisson,3.0,2.0,home,1-1
+2026-06-08T16:58:03+00:00,2026-06-22,France,Iraq,True,0.774,0.171,0.055,home,v1_poisson,3.0,0.0,home,2-0
+2026-06-08T16:58:03+00:00,2026-06-21,Uruguay,Cape Verde,True,0.647,0.258,0.095,home,v1_poisson,2.0,2.0,draw,1-0
+2026-06-08T16:58:03+00:00,2026-06-21,Spain,Saudi Arabia,True,0.856,0.113,0.031,home,v1_poisson,4.0,0.0,home,2-0
+2026-06-08T16:58:03+00:00,2026-06-23,Portugal,Uzbekistan,True,0.644,0.247,0.109,home,v1_poisson,,,,1-0
+2026-06-08T16:58:03+00:00,2026-06-24,Morocco,Haiti,True,0.816,0.143,0.041,home,v1_poisson,4.0,2.0,home,2-0
+2026-06-08T16:58:03+00:00,2026-06-25,Paraguay,Australia,True,0.305,0.358,0.337,draw,v1_poisson,0,0,draw,0-0
+2026-06-08T16:58:03+00:00,2026-06-21,New Zealand,Egypt,True,0.139,0.328,0.534,away,v1_poisson,1.0,3.0,away,0-1
+2026-06-08T16:58:03+00:00,2026-06-27,Croatia,Ghana,True,0.649,0.234,0.117,home,v1_poisson,,,,1-0
+2026-06-08T16:58:03+00:00,2026-06-27,Panama,England,True,0.041,0.135,0.824,away,v1_poisson,,,,0-2
+2026-06-08T16:58:03+00:00,2026-06-27,Colombia,Portugal,True,0.312,0.288,0.4,away,v1_poisson,,,,1-1
+2026-06-08T16:58:03+00:00,2026-06-27,Jordan,Argentina,True,0.04,0.137,0.823,away,v1_poisson,,,,0-2
+2026-06-08T16:58:03+00:00,2026-06-27,Algeria,Austria,True,0.291,0.294,0.416,away,v1_poisson,,,,1-1
+2026-06-08T16:58:03+00:00,2026-06-26,Senegal,Iraq,True,0.587,0.28,0.133,home,v1_poisson,5,0,home,1-0
+2026-06-08T16:58:03+00:00,2026-06-26,Norway,France,True,0.242,0.271,0.487,away,v1_poisson,1,4,away,1-1
+2026-06-08T16:58:03+00:00,2026-06-26,Uruguay,Spain,True,0.184,0.302,0.514,away,v1_poisson,0,1,away,0-1
+2026-06-08T16:58:03+00:00,2026-06-26,Cape Verde,Saudi Arabia,True,0.328,0.347,0.325,draw,v1_poisson,0,0,draw,0-0
+2026-06-08T16:58:03+00:00,2026-06-26,New Zealand,Belgium,True,0.051,0.167,0.782,away,v1_poisson,1,5,away,0-2
+2026-06-08T16:58:03+00:00,2026-06-26,Egypt,Iran,True,0.284,0.343,0.373,away,v1_poisson,1,1,draw,0-0
+2026-06-08T16:58:03+00:00,2026-06-25,Tunisia,Netherlands,True,0.153,0.267,0.58,away,v1_poisson,1,3,away,0-1
+2026-06-08T16:58:03+00:00,2026-06-25,Japan,Sweden,True,0.503,0.269,0.228,home,v1_poisson,1,1,draw,1-1
+2026-06-08T16:58:03+00:00,2026-06-25,Ecuador,Germany,True,0.281,0.336,0.383,away,v1_poisson,2,1,home,0-0
+2026-06-08T16:58:03+00:00,2026-06-25,Curaçao,Ivory Coast,True,0.078,0.212,0.709,away,v1_poisson,0,2,away,0-1
+2026-06-08T16:58:03+00:00,2026-06-25,United States,Turkey,False,0.343,0.258,0.399,away,v1_poisson,2,3,away,1-1
+2026-06-08T16:58:03+00:00,2026-06-21,Belgium,Iran,True,0.52,0.274,0.206,home,v1_poisson,0.0,0.0,draw,1-1
+2026-06-08T16:58:03+00:00,2026-06-27,DR Congo,Uzbekistan,True,0.288,0.399,0.313,draw,v1_poisson,,,,0-0
+2026-06-08T16:58:03+00:00,2026-06-20,Netherlands,Sweden,True,0.603,0.22,0.178,home,v1_poisson,5.0,1.0,home,1-1
+2026-06-08T16:58:03+00:00,2026-06-15,Spain,Cape Verde,True,0.868,0.103,0.029,home,v1_poisson,0.0,0.0,draw,2-0
+2026-06-08T16:58:03+00:00,2026-06-15,Iran,New Zealand,True,0.616,0.271,0.113,home,v1_poisson,2.0,2.0,draw,1-0
+2026-06-08T16:58:03+00:00,2026-06-15,Belgium,Egypt,True,0.545,0.285,0.17,home,v1_poisson,1.0,1.0,draw,1-0
+2026-06-08T16:58:03+00:00,2026-06-14,Sweden,Tunisia,True,0.385,0.313,0.302,home,v1_poisson,5.0,1.0,home,1-1
+2026-06-08T16:58:03+00:00,2026-06-14,Netherlands,Japan,True,0.416,0.29,0.294,home,v1_poisson,2.0,2.0,draw,1-1
+2026-06-08T16:58:03+00:00,2026-06-14,Ivory Coast,Ecuador,True,0.187,0.384,0.429,away,v1_poisson,1.0,0.0,home,0-0
+2026-06-08T16:58:03+00:00,2026-06-14,Germany,Curaçao,True,0.936,0.051,0.013,home,v1_poisson,7.0,1.0,home,3-0
+2026-06-08T16:58:03+00:00,2026-06-13,Australia,Turkey,True,0.341,0.297,0.361,away,v1_poisson,2.0,0.0,home,1-1
+2026-06-08T16:58:03+00:00,2026-06-13,Haiti,Scotland,True,0.105,0.191,0.704,away,v1_poisson,0.0,1.0,away,0-2
+2026-06-08T16:58:03+00:00,2026-06-13,Brazil,Morocco,True,0.383,0.349,0.269,home,v1_poisson,1.0,1.0,draw,0-0
+2026-06-08T16:58:03+00:00,2026-06-13,Qatar,Switzerland,True,0.057,0.129,0.814,away,v1_poisson,1.0,1.0,draw,0-2
+2026-06-08T16:58:03+00:00,2026-06-12,United States,Paraguay,False,0.348,0.313,0.338,home,v1_poisson,4.0,1.0,home,1-1
+2026-06-08T16:58:03+00:00,2026-06-12,Canada,Bosnia and Herzegovina,False,0.598,0.248,0.154,home,v1_poisson,1.0,1.0,draw,1-0
+2026-06-08T16:58:03+00:00,2026-06-11,South Korea,Czech Republic,True,0.365,0.297,0.338,home,v1_poisson,2.0,1.0,home,1-1
+2026-06-08T16:58:03+00:00,2026-06-20,Tunisia,Japan,True,0.19,0.324,0.486,away,v1_poisson,0.0,4.0,away,0-1
+2026-06-08T16:58:03+00:00,2026-06-15,Saudi Arabia,Uruguay,True,0.096,0.271,0.634,away,v1_poisson,1.0,1.0,draw,0-1
+2026-06-08T16:58:03+00:00,2026-06-16,France,Senegal,True,0.528,0.287,0.186,home,v1_poisson,3.0,1.0,home,1-0
+2026-06-08T16:58:03+00:00,2026-06-11,Mexico,South Africa,False,0.596,0.261,0.143,home,v1_poisson,2.0,0.0,home,1-0
+2026-06-08T16:58:03+00:00,2026-06-16,Argentina,Algeria,True,0.673,0.227,0.099,home,v1_poisson,3.0,0.0,home,1-0
+2026-06-08T16:58:03+00:00,2026-06-20,Ecuador,Curaçao,True,0.798,0.165,0.037,home,v1_poisson,0.0,0.0,draw,2-0
+2026-06-08T16:58:03+00:00,2026-06-20,Germany,Ivory Coast,True,0.587,0.254,0.159,home,v1_poisson,2.0,1.0,home,1-0
+2026-06-08T16:58:03+00:00,2026-06-19,Turkey,Paraguay,True,0.37,0.315,0.315,home,v1_poisson,0.0,1.0,away,1-1
+2026-06-08T16:58:03+00:00,2026-06-19,United States,Australia,False,0.338,0.295,0.367,away,v1_poisson,2.0,0.0,home,1-1
+2026-06-08T16:58:03+00:00,2026-06-16,Iraq,Norway,True,0.094,0.206,0.701,away,v1_poisson,1.0,4.0,away,0-2
+2026-06-08T16:58:03+00:00,2026-06-19,Scotland,Morocco,True,0.172,0.32,0.508,away,v1_poisson,0.0,1.0,away,0-1
+2026-06-08T16:58:03+00:00,2026-06-18,Canada,Qatar,False,0.735,0.172,0.093,home,v1_poisson,6.0,0.0,home,2-0
+2026-06-08T16:58:03+00:00,2026-06-19,Brazil,Haiti,True,0.921,0.061,0.018,home,v1_poisson,3.0,0.0,home,3-0
+2026-06-08T16:58:03+00:00,2026-06-18,Mexico,South Korea,False,0.46,0.294,0.246,home,v1_poisson,1.0,0.0,home,1-1
+2026-06-08T16:58:03+00:00,2026-06-18,Czech Republic,South Africa,True,0.476,0.294,0.229,home,v1_poisson,1.0,1.0,draw,1-1
+2026-06-08T16:58:03+00:00,2026-06-17,Ghana,Panama,True,0.379,0.306,0.314,home,v1_poisson,1.0,0.0,home,1-1
+2026-06-08T16:58:03+00:00,2026-06-17,England,Croatia,True,0.502,0.301,0.197,home,v1_poisson,4.0,2.0,home,1-0
+2026-06-08T16:58:03+00:00,2026-06-17,Uzbekistan,Colombia,True,0.13,0.272,0.598,away,v1_poisson,1.0,3.0,away,0-1
+2026-06-08T16:58:03+00:00,2026-06-17,Portugal,DR Congo,True,0.657,0.242,0.101,home,v1_poisson,1.0,1.0,draw,1-0
+2026-06-08T16:58:03+00:00,2026-06-16,Austria,Jordan,True,0.605,0.242,0.153,home,v1_poisson,3.0,1.0,home,1-0
+2026-06-08T16:58:03+00:00,2026-06-18,Switzerland,Bosnia and Herzegovina,True,0.686,0.208,0.106,home,v1_poisson,4.0,1.0,home,2-0

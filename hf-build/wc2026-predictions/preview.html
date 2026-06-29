@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Preview — WC2026 Predictions</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    font-family: system-ui, -apple-system, sans-serif;
+    padding: 24px 20px 40px;
+    color: #fff;
+  }
+
+  h2 {
+    font-size: 0.85rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #546e7a;
+    margin-bottom: 16px;
+  }
+
+  /* ── Viewport ── */
+  .viewport {
+    width: 100%;
+    max-width: 1280px;
+    aspect-ratio: 16 / 9;
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 80px rgba(0,0,0,0.9), 0 0 0 1px rgba(255,255,255,0.06);
+    background: #07090f;
+  }
+
+  .viewport iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1920px;
+    height: 1080px;
+    border: none;
+    transform-origin: top left;
+  }
+
+  /* ── Transport ── */
+  .transport {
+    margin-top: 20px;
+    width: 100%;
+    max-width: 1280px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .btn {
+    background: #00e676;
+    border: none;
+    border-radius: 7px;
+    padding: 9px 22px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    color: #000;
+    white-space: nowrap;
+    transition: background 0.15s;
+  }
+
+  .btn:hover { background: #69f0ae; }
+
+  .btn.secondary {
+    background: rgba(255,255,255,0.08);
+    color: #fff;
+    border: 1px solid rgba(255,255,255,0.12);
+  }
+
+  .btn.secondary:hover { background: rgba(255,255,255,0.14); }
+
+  input[type=range] {
+    flex: 1;
+    height: 5px;
+    accent-color: #00e676;
+    cursor: pointer;
+  }
+
+  .time {
+    font-size: 13px;
+    color: #546e7a;
+    min-width: 90px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* ── Scene list ── */
+  .scene-list {
+    margin-top: 24px;
+    width: 100%;
+    max-width: 1280px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .scene-chip {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 6px;
+    padding: 6px 14px;
+    font-size: 12px;
+    cursor: pointer;
+    color: #8090a8;
+    transition: all 0.15s;
+  }
+
+  .scene-chip:hover {
+    background: rgba(0,230,118,0.1);
+    border-color: rgba(0,230,118,0.35);
+    color: #00e676;
+  }
+
+  .info {
+    margin-top: 20px;
+    font-size: 12px;
+    color: #2d3a4a;
+    text-align: center;
+    line-height: 1.6;
+  }
+</style>
+</head>
+<body>
+
+<h2>HyperFrames Preview — WC2026 Predictions</h2>
+
+<div class="viewport" id="viewport">
+  <iframe id="comp" src="index.html" onload="onLoad()"></iframe>
+</div>
+
+<div class="transport">
+  <button class="btn" id="playBtn" onclick="togglePlay()">▶ Play</button>
+  <button class="btn secondary" onclick="restart()">↺ Restart</button>
+  <input type="range" id="scrubber" min="0" max="26000" value="0" step="16"
+         oninput="onScrub(this.value)">
+  <div class="time" id="timeDisp">0.00 / 26.00s</div>
+</div>
+
+<div class="scene-list">
+  <div class="scene-chip" onclick="jumpTo(0)">① Title (0s)</div>
+  <div class="scene-chip" onclick="jumpTo(3)">② Model (3s)</div>
+  <div class="scene-chip" onclick="jumpTo(7)">③ France vs CIV (7s)</div>
+  <div class="scene-chip" onclick="jumpTo(11)">④ Spain vs Iraq (11s)</div>
+  <div class="scene-chip" onclick="jumpTo(15)">⑤ WC Openers (15s)</div>
+  <div class="scene-chip" onclick="jumpTo(19)">⑥ Stats (19s)</div>
+  <div class="scene-chip" onclick="jumpTo(23)">⑦ Outro (23s)</div>
+</div>
+
+<p class="info">
+  Scrub timeline or click a scene chip to jump · Space to play/pause<br>
+  Render: <code>npx hyperframes render index.html --output wc2026.mp4</code>
+</p>
+
+<script>
+  const DURATION = 26;
+  let playing = false;
+  let startWall = null;
+  let offsetMs = 0;
+  let raf = null;
+  let tl = null;
+
+  function scaleViewport() {
+    const vp = document.getElementById('viewport');
+    const iframe = document.getElementById('comp');
+    const scale = vp.clientWidth / 1920;
+    iframe.style.transform = `scale(${scale})`;
+  }
+
+  function onLoad() {
+    scaleViewport();
+    setTimeout(() => {
+      try {
+        tl = document.getElementById('comp').contentWindow.__timelines['main'];
+        if (tl) tl.seek(0);
+      } catch(e) {}
+    }, 400);
+  }
+
+  function getTimeline() {
+    if (!tl) {
+      try { tl = document.getElementById('comp').contentWindow.__timelines['main']; }
+      catch(e) {}
+    }
+    return tl;
+  }
+
+  function seek(ms) {
+    const t = getTimeline();
+    if (t) t.seek(ms / 1000);
+    document.getElementById('scrubber').value = ms;
+    document.getElementById('timeDisp').textContent =
+      `${(ms / 1000).toFixed(2)} / ${DURATION}.00s`;
+  }
+
+  function onScrub(val) {
+    offsetMs = parseFloat(val);
+    seek(offsetMs);
+    if (playing) startWall = performance.now() - offsetMs;
+  }
+
+  function togglePlay() {
+    playing = !playing;
+    document.getElementById('playBtn').textContent = playing ? '⏸ Pause' : '▶ Play';
+    if (playing) {
+      startWall = performance.now() - offsetMs;
+      tick();
+    } else {
+      cancelAnimationFrame(raf);
+    }
+  }
+
+  function restart() {
+    playing = false;
+    cancelAnimationFrame(raf);
+    document.getElementById('playBtn').textContent = '▶ Play';
+    offsetMs = 0;
+    seek(0);
+  }
+
+  function jumpTo(secs) {
+    offsetMs = secs * 1000;
+    seek(offsetMs);
+    if (playing) startWall = performance.now() - offsetMs;
+  }
+
+  function tick() {
+    const elapsed = performance.now() - startWall;
+    const ms = Math.min(elapsed, DURATION * 1000);
+    seek(ms);
+    offsetMs = ms;
+    if (ms < DURATION * 1000 && playing) {
+      raf = requestAnimationFrame(tick);
+    } else if (ms >= DURATION * 1000) {
+      playing = false;
+      document.getElementById('playBtn').textContent = '▶ Play';
+    }
+  }
+
+  // Space bar
+  document.addEventListener('keydown', e => {
+    if (e.code === 'Space') { e.preventDefault(); togglePlay(); }
+  });
+
+  window.addEventListener('resize', scaleViewport);
+</script>
+</body>
+</html>
