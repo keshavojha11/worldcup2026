@@ -72,6 +72,7 @@ one) and friendlies down-weighted because they are noisier.
 ```bash
 python3 -m pip install -r requirements.txt     # pandas, numpy, scipy, scikit-learn, statsmodels
 cp .env.example .env                           # optional: add an Odds API key for market data
+python3 check_reproducibility.py               # smoke test: engine still matches reference outputs
 python3 05_backtest.py                          # the walk-forward calibration harness
 python3 07_predict_wc.py                        # frozen-model predictions for WC fixtures
 python3 18_evaluate.py                          # the proper-scoring scoreboard (Brier/RPS/calibration)
@@ -84,6 +85,7 @@ python3 18_evaluate.py                          # the proper-scoring scoreboard 
 | File | What it does |
 |---|---|
 | `wc_model.py` | The frozen v1_poisson engine (factored out, importable). |
+| `check_reproducibility.py` | Smoke test that verifies the frozen engine still matches reference outputs. |
 | `03_model.py`, `07_predict_wc.py` | Fit the model; predict WC fixtures. |
 | `05_backtest.py` | Walk-forward, no-leakage backtest and tuning rig. |
 | `18_evaluate.py` | Proper-scoring scoreboard: Brier, RPS, calibration vs climatology and market. |
